@@ -23,10 +23,16 @@ See the README at https://github.com/agaricusb/ForgeMod for details how to setup
 
 Experiments adopting existing mods to this build process:
 
+### 1.5
+
+* https://github.com/agaricusb/ironchest/tree/maven-dev
+
+### 1.4.7
+
 * https://github.com/agaricusb/BuildCraft/commits/maven-dev (vanilla) + https://github.com/agaricusb/BuildCraft/commits/mcpc-dev - enhanced version for MCPC+ Forge/Bukkit merge with events, see http://mcportcentral.co.za/wiki/index.php?title=Mods_and_Plugins_for_1.4.7
 * https://github.com/agaricusb/OreDupeFix - now fully using; pilot project (good example of a remapped dependency, IC2)
 * https://github.com/agaricusb/TinkersConstruct/tree/maven - [merged](https://github.com/mDiyo/TinkersConstruct/pull/1) into https://github.com/mDiyo/TinkersConstruct
 * https://github.com/agaricusb/ForgeEssentialsMain/tree/maven-dev - builds, but some [difficulties](https://github.com/ForgeEssentials/ForgeEssentialsMain/pull/506) adapting to double-zipped distribution - example of a coremod
 * https://github.com/agaricusb/ForgeBackup/tree/maven-dev - coremod
 * https://github.com/agaricusb/EasyCrafting/tree/maven-dev - 
-* https://github.com/agaricusb/ironchest/tree/maven-dev - 
+* https://github.com/agaricusb/ironchest/tree/maven-dev-mc147 - 
