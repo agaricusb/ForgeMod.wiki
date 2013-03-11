@@ -26,6 +26,7 @@ Experiments adopting existing mods to this build process:
 ### 1.5
 
 * https://github.com/agaricusb/ironchest/tree/maven-dev
+* https://github.com/agaricusb/Equivalent-Exchange-3/tree/maven-dev
 
 ### 1.4.7
 
