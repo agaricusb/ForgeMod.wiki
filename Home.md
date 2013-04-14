@@ -23,6 +23,12 @@ See the README at https://github.com/agaricusb/ForgeMod for details how to setup
 
 Experiments adopting existing mods to this build process:
 
+### 1.5.1
+
+* https://github.com/MinecraftPortCentral/MCPC-Plus - using SpecialSourceMP with a pom.xml similar to ForgeMod
+* https://github.com/agaricusb/OreDupeFix -
+* https://github.com/agaricusb/PlaceholderBlocks -
+
 ### 1.5
 
 * https://github.com/agaricusb/ironchest/tree/maven-dev -
