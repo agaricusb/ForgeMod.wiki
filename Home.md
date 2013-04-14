@@ -26,8 +26,9 @@ Experiments adopting existing mods to this build process:
 ### 1.5.1
 
 * https://github.com/MinecraftPortCentral/MCPC-Plus - using SpecialSourceMP with a pom.xml similar to ForgeMod
-* https://github.com/agaricusb/OreDupeFix -
+* https://github.com/agaricusb/ModAnalyzer -
 * https://github.com/agaricusb/PlaceholderBlocks -
+* https://github.com/agaricusb/OreDupeFix -
 
 ### 1.5
 
