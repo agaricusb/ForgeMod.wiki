@@ -21,7 +21,7 @@ See the README at https://github.com/agaricusb/ForgeMod for details how to setup
 
 ## Mods
 
-Experiments adopting existing mods to this build process:
+Experiments adopting existing mods to (or developing new mods using) this build process:
 
 ### 1.5.1
 
@@ -35,7 +35,7 @@ Experiments adopting existing mods to this build process:
 * https://github.com/agaricusb/ironchest/tree/maven-dev -
 * https://github.com/agaricusb/Equivalent-Exchange-3/tree/maven-dev - 
 * https://github.com/agaricusb/FlansMod/tree/maven-dev -
-* https://github.com/agaricusb/OreDupeFix -
+* https://github.com/agaricusb/OreDupeFix - first new mod developed with ForgeMod from day 1
 
 ### 1.4.7
 
