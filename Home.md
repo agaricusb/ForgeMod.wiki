@@ -29,6 +29,7 @@ Experiments adopting existing mods to (or developing new mods using) this build 
 * https://github.com/agaricusb/ModAnalyzer -
 * https://github.com/agaricusb/PlaceholderBlocks -
 * https://github.com/agaricusb/OreDupeFix -
+* https://github.com/agaricusb/NetherOres/tree/maven-dev
 
 ### 1.5
 
