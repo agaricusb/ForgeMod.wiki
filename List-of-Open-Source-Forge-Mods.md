@@ -13,6 +13,8 @@ Mod | Thread | License
 [Atum](https://github.com/rebelkeithy/atum) |  |  
 [Barrels](http://www.minecraftforum.net/topic/1694276-the-barrels-mod) |  |  
 [BetterStorage](https://github.com/copyboy/mod_BetterStorage) |  |  
+[Biomes O' Plenty](https://github.com/ted80/BiomesOPlenty) | unknown | 
+[BOP Integration](https://github.com/futureamnet/BOP-Integration) | unknown | 
 [Biotech](https://github.com/liquidgithub/Biotech) |  |  
 [BlockBreaker (formerly Connected Destruction)](https://github.com/bspkrs/BlockBreaker) |  |  
 [Boxes](https://github.com/Matchlighter/Boxes) |  |  
@@ -24,13 +26,17 @@ Mod | Thread | License
 [CoFHLib](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Compact Solars](https://github.com/cpw/compactsolars) |  |  
 [Compact Mobs](https://github.com/itsZN/CompactMobs) |  |  
+[Compact Windmills](https://github.com/Aroma1997/CompactWindmills) | [GPL v3](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
+[Complex Machines](https://github.com/pixlepix/complexmachines) | unknown | 
 [CraftGuide](https://github.com/Uristqwerty/CraftGuide) |  |  
 [CrystalAlchemy](https://github.com/JamEngulfer/crystal-alchemy) |  |  
+[Chococraft](https://github.com/ArnoSaxena/chococraft) | unknown | 
 [DebugHack (Disables F3 screen, simple mod in Scala)](https://github.com/RainWarrior/DebugHack) |  |  
 [DirectionHUD (BaseMod)](https://github.com/bspkrs/DirectionHUD) |  |  
 [DreamLand](https://github.com/JennyLeeP/JLPModJam) |  |  
 [DynmapForge](https://github.com/webbukkit/DynmapForge) |  |  
 [Easy Crafting](https://github.com/LepkoQQ/EasyCrafting) |  |  
+[Elemental Sciences](https://github.com/jezzadabomb338/ElementalSciences) | [GPL](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING) | 
 [Elemental Tinkerer](https://github.com/Vazkii/ElementalTinkerer) |  |  
 [Enhanced Portals](https://github.com/ShadedDimension/enhanced-portals) |  |  
 [Equivalent Exchange 3](https://github.com/pahimar/Equivalent-Exchange-3) |  |  
@@ -42,7 +48,9 @@ Mod | Thread | License
 [Forge Essentials](https://github.com/ForgeEssentials/ForgeEssentialsMain) |  |  
 [Generic Mod](https://github.com/havvy/Generic-Mod) |  |  
 [GraveStone mod](https://github.com/NightKosh/GraveStone-mod) |  |  
+[Greg's Lighting](https://github.com/CannibalVox/GregsLighting) | unknown | 
 [GuiAPI (CoreMod)](https://github.com/ShaRose/GuiAPI) |  |  
+[Jarmod2CoreMod)](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | 
 [TerraFirmaCraft](https://github.com/Deadrik/TFCraft) |  |  
 [TickThreading](https://github.com/nallar/TickThreading) |  |
 [TickProfiler](https://github.com/nallar/TickProfiler) | [LGPL v3](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
@@ -57,7 +65,8 @@ Mod | Thread | License
 [LiquidUU](https://github.com/narc0tiq/LiquidUU) |  |  
 [LogisticPipes](https://github.com/RS485/LogisticsPipes) |  |  
 [LuaForge](https://github.com/tiin57/LuaForge) |  |  
-[MapWriter](http://www.minecraftforum.net/topic/1570989-151-forge-mapwriter-an-open-source-mini-map) |  |  
+[Metallurgy3](https://github.com/RebelKeithy/Metallurgy3) | unknown | 
+[MapWriter](https://github.com/daveyliam/mapwriter]) | unknown | [Thread](http://www.minecraftforum.net/topic/1570989-151-forge-mapwriter-an-open-source-mini-map) |  |  
 [MAtmos](https://github.com/Hurricaaane/MAtmos) |  |  
 [MCPC-Plus (BaseMod)](https://github.com/MinecraftPortCentral/MCPC-Plus) |  |  
 [Minechem](https://github.com/perky/Minechem) |  |  
@@ -67,6 +76,7 @@ Mod | Thread | License
 [MineForever](https://bitbucket.org/briman0094/mineforever) |  |  
 [MineTech+](https://github.com/aronthor/MineTech) |  |  
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
+[ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
 [MobTalker](https://github.com/fls81245/Minecraft_MobTalker) |  |  
 [Modular Force Field System](https://bitbucket.org/SeargeDP/modularforcefieldsystem) |  |  
 [Modular Powersuits (partially written in Scala)](https://github.com/MachineMuse/MachineMusePowersuits) |  |  
@@ -74,6 +84,7 @@ Mod | Thread | License
 [MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) |  |  
 [NanoCircuitMod](https://github.com/CyanideX/NCM) |  |  
 [Natura](https://github.com/mDiyo/Natura) |  |  
+[NEIAddons](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
 [NetherOres](https://github.com/powercrystals/NetherOres) |  |  
 [NumiRP](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
 [OreDupeFix](https://github.com/agaricusb/OreDupeFix) |  |  
@@ -92,6 +103,7 @@ Mod | Thread | License
 [StatusEffectHUD (BaseMod)](https://github.com/bspkrs/StatusEffectHUD) |  |  
 [Telicraft](https://github.com/telinc1/Telicraft) |  |  
 [Tinkers' Construct](https://github.com/mDiyo/TinkersConstruct) |  |  
+[Thaumic Tinkerer](https://github.com/Vazkii/ThaumicTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](https://github.com/tarun1998/ThirstMod) |  |  
 [TreeCapitator (CoreMod)](https://github.com/bspkrs/TreeCapitator) |  |  
 [Tutorial by TarzanBuzzyMan (demonstrates use of TESR and ISBRH)](https://github.com/TarzanBuzzyMan/tutorial) |  |  
