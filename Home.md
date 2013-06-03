@@ -27,6 +27,7 @@ Experiments adopting existing mods to (or developing new mods using) this build 
 * https://github.com/MinecraftPortCentral/MCPC-Plus - using SpecialSourceMP with a pom.xml similar to ForgeMod, reobfuscating both to 1.5.2 ("B" builds) and 1.5.1 (151compat "C" builds)
 * https://github.com/agaricusb/HighlightTips
 * https://github.com/agaricusb/ModAnalyzer
+* https://github.com/agaricusb/MiscConfiguration
 
 ### 1.5.1
 
