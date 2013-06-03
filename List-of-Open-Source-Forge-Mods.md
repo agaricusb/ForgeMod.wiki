@@ -1,6 +1,6 @@
 See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 
-Mod | Thread | License
+Mod | License | Thread
 --- | --- | ---
 [Additional BuildCraft Objects](href="https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) |  |  
 [AdvancedPowerManagement](https://github.com/pantheis/AdvancedPowerManagement) |  |  
