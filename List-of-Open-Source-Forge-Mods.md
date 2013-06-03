@@ -43,8 +43,10 @@ Mod | Thread | License
 [GraveStone mod](https://github.com/NightKosh/GraveStone-mod) |  |  
 [GuiAPI (CoreMod)](https://github.com/ShaRose/GuiAPI) |  |  
 [TerraFirmaCraft](https://github.com/Deadrik/TFCraft) |  |  
-[TickThreading](https://github.com/nallar/TickThreading) |  |  
+[TickThreading](https://github.com/nallar/TickThreading) |  |
+[TickProfiler](https://github.com/nallar/TickProfiler) | [LGPL v3](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
 [THX Helicopter Mod](https://github.com/theoxylo/minecraft_mod_thx) |  |  
+[HighlightTips](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
 [Industrial SpaceCraft](https://bitbucket.org/isc1/isc1pub/src) |  |  
 [Inventory Tweaks](https://github.com/Lordmau5/InventoryTweaks) |  |  
 [Inficraft](https://github.com/mDiyo/Inficraft) |  |  
@@ -63,6 +65,7 @@ Mod | Thread | License
 [MineFluence(Breed your own bacterias!!)](https://github.com/IonianCupcake/MineFluence) |  |  
 [MineForever](https://bitbucket.org/briman0094/mineforever) |  |  
 [MineTech+](https://github.com/aronthor/MineTech) |  |  
+[MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [MobTalker](https://github.com/fls81245/Minecraft_MobTalker) |  |  
 [Modular Force Field System](https://bitbucket.org/SeargeDP/modularforcefieldsystem) |  |  
 [Modular Powersuits (partially written in Scala)](https://github.com/MachineMuse/MachineMusePowersuits) |  |  
@@ -71,9 +74,11 @@ Mod | Thread | License
 [NanoCircuitMod](https://github.com/CyanideX/NCM) |  |  
 [Natura](https://github.com/mDiyo/Natura) |  |  
 [NetherOres](https://github.com/powercrystals/NetherOres) |  |  
+[NumiRP](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
 [OreDupeFix](https://github.com/agaricusb/OreDupeFix) |  |  
 [Painter's Flower Pot](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) |  |  
 [Petroleum Generator](https://github.com/chrisduran/petroleumgenerator) |  |  
+[PlaceholderBlocks](https://github.com/agaricusb/PlaceholderBlocks) | [BSD](https://github.com/agaricusb/PlaceholderBlocks/blob/master/LICENSE) | 
 [PlasmaCraft](https://github.com/Malkierian/PlasmaCraft) |  |  
 [Plugins for Forestry](https://github.com/denoflionsx/PluginsForForestry) |  |  
 [Power Converters](https://github.com/powercrystals/PowerConverters) |  |  
