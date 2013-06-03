@@ -12,7 +12,7 @@ See the README at https://github.com/agaricusb/ForgeMod for details how to setup
 * No decompilation, avoiding the time, decompile errors, patch fixes required, and need for a decompiler (such as fernflower)
 * Existing mods can be adapted to this process in most cases, new mods should have no trouble ether
 * Supports coremods and custom access transformers (see examples)
-* Open sourced under a permissively license ([SpecialSource](https://github.com/md-5/SpecialSource) is BSD-licensed and [SpecialSourceMP](https://github.com/agaricusb/SpecialSourceMP) is Apache-licensed)
+* Open sourced under a permissive license ([SpecialSource](https://github.com/md-5/SpecialSource) is BSD-licensed and [SpecialSourceMP](https://github.com/agaricusb/SpecialSourceMP) is Apache-licensed)
 
 ## Limitations
 
