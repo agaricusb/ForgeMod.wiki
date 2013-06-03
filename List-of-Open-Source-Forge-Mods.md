@@ -21,6 +21,7 @@ Mod | Thread | License
 [Camping Mod](https://github.com/Rikmuld/Camping-Mod) |  |  
 [Carpenter's Slope](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) |  |  
 [ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  |  
+[CoFHLib](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Compact Solars](https://github.com/cpw/compactsolars) |  |  
 [Compact Mobs](https://github.com/itsZN/CompactMobs) |  |  
 [CraftGuide](https://github.com/Uristqwerty/CraftGuide) |  |  
