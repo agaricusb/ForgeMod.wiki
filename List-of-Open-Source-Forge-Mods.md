@@ -3,7 +3,7 @@ See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | 
-[AdditionalPipesBC)(https://github.com/tcooc/AdditionalPipesBC) | [GitHub](https://github.com/tcooc/AdditionalPipesBC) | unknown
+[AdditionalPipesBC](https://github.com/tcooc/AdditionalPipesBC) | [GitHub](https://github.com/tcooc/AdditionalPipesBC) | unknown
 [AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
 [Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
 [Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
