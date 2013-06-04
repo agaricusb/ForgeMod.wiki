@@ -41,7 +41,7 @@ Mod Thread | Source Repository | License | Notes
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [Creative Commons Attribution-ShareAlike 3.0 Unported License](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
-[FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | unknown
+[FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
 [ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [License](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [Generic Mod](http://www.minecraftforge.net/wiki/Generic_Mod‎) | [GitHub](https://github.com/havvy/Generic-Mod) | unknown
@@ -56,7 +56,7 @@ Mod Thread | Source Repository | License | Notes
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
-[IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) |  unknown | BaseMod
+[IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) |  [CC BY-NC-SA 3.0](https://github.com/bspkrs/IngameInfo/blob/master/resources/LICENSE) | BaseMod
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
 [ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
 [LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) 
