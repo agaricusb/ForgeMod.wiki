@@ -27,7 +27,7 @@ Mod Thread | Source Repository | License | Notes
 [Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
 [Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | unknown | 
 [CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
-[CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [GPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING)  
+[CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [LGPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING)  
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | unknown | 
 [DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
 [DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
