@@ -12,8 +12,10 @@ Mod Thread | Source Repository | License | Notes
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
 [Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
+[Enhanced Books](http://www.minecraftforum.net/topic/1565833-) | [GitHub](https://github.com/aerobit/enhancedbooks) | [WTFPL v2](https://github.com/aerobit/EnhancedBooks/blob/master/LICENSE)
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING.LESSER)
 [Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [LGPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER)
+[ExtraneousCraft](http://www.minecraftforum.net/topic/1720161-) | [GitHub](https://github.com/Astorian/ExtraneousCraft) | [LGPLv3](https://github.com/Astorian/ExtraneousCraft/blob/master/COPYING.LESSER) 
 [ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [MIT](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
@@ -86,6 +88,7 @@ Mod Thread | Source Repository | License | Notes
 [Electric Expansion](http://www.minecraftforum.net/topic/1626915-) | [GitHub](https://github.com/Alex-hawks/Electric-Expansion) | [It's My Stuff License](https://github.com/Alex-hawks/Electric-Expansion/blob/master/Mod%20License.txt) 
 [Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [CC BY-NC-SA 3.0](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [CC BY-SA 3.0](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
+[ForgeMultipart](https://github.com/Chicken-Bones/ForgeMultipart) | [GitHub](https://github.com/Chicken-Bones/ForgeMultipart) | unknown
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
 [FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
