@@ -125,7 +125,7 @@ Mod Thread | Source Repository | License | Notes
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
-[Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
+[Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [CC BY-NC-SA 3.0 ](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
 [TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
 [Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
