@@ -1,6 +1,6 @@
 See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 
-# Open source
+### Open source
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPL](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
@@ -50,7 +50,7 @@ Mod Thread | Source Repository | License | Notes
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
 [Wires and Circuits](http://www.minecraftforum.net/topic/1770603-) | [GitHub](https://github.com/dmillerw/WiresAndCircuits) | [LGPLv3](https://github.com/dmillerw/WiresAndCircuits-OLD/blob/new-code/COPYING.LESSER) | 
 
-# Proprietary with source available / unknown
+### Proprietary with source available / unknown
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | 
