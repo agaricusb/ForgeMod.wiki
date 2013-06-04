@@ -14,7 +14,7 @@ Mod Thread | Source Repository | License | Notes
 [Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
 [BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
 [Biotech](http://wiki.universalelectricity.com/biotech) | [GitHub](https://github.com/liquidgithub/Biotech) |  [Modified MMPL](https://github.com/liquidgithub/Biotech/blob/master/README.md)
-[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | unknown | formerly Connected Destruction
+[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | [License](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPL](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
@@ -30,7 +30,7 @@ Mod Thread | Source Repository | License | Notes
 [CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [GPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING)  
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | unknown | 
 [DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
-[DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown | BaseMod
+[DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | [License](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [GPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING)
 [DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
