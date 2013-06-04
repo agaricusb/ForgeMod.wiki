@@ -95,7 +95,7 @@ Mod Thread | Source Repository | License | Notes
 [Scottish Biomes](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [GitHub](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [Public domain](https://github.com/ScottKillen/Minecraft-ScottishBiomes/blob/master/readme.md) | Reference mod for developers
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
-[StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown |  BaseMod
+[StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Telicraft](http://www.minecraftforum.net/topic/1617944-) | [GitHub](https://github.com/telinc1/Telicraft) |  [LGPLv3](https://github.com/telinc1/Telicraft/blob/master/COPYING.LESSER)
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
