@@ -37,7 +37,7 @@ Mod Thread | Source Repository | License | Notes
 [Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [CC BY-NC-SA 3.0](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING.LESSER)
-[Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [GPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING)
+[Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [LGPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER)
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [CC BY-SA 3.0](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
