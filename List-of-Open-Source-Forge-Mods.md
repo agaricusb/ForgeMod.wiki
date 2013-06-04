@@ -70,7 +70,7 @@ Mod Thread | Source Repository | License | Notes
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
 [MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
 [MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
-[MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/COPYING.LESSER?at=master)
+[MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3+ with restriction](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/License%20Template.txt?at=master)
 [MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
