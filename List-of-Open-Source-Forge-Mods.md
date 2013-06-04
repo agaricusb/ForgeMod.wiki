@@ -44,6 +44,8 @@ Mod Thread | Source Repository | License | Notes
 [TerraFirmaCraft](http://www.minecraftforum.net/topic/913258-) | [GitHub](https://github.com/Deadrik/TFCraft) | [GPLv3](https://github.com/Deadrik/TFCraft/blob/master/license.txt)
 [THX Helicopter Mod](http://www.minecraftforum.net/topic/763209-) | [GitHub](https://github.com/theoxylo/minecraft_mod_thx) | [MIT](https://github.com/theoxylo/minecraft_mod_thx/blob/master/README.txt#L328)
 [Telicraft](http://www.minecraftforum.net/topic/1617944-) | [GitHub](https://github.com/telinc1/Telicraft) |  [LGPLv3](https://github.com/telinc1/Telicraft/blob/master/COPYING.LESSER)
+[TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1 (GPLv3/FreeBSD)](https://github.com/nallar/TickThreading/blob/master/LICENSE)
+[TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1 (GPLv3/FreeBSD)](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
 [Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
 [Wires and Circuits](http://www.minecraftforum.net/topic/1770603-) | [GitHub](https://github.com/dmillerw/WiresAndCircuits) | [LGPLv3](https://github.com/dmillerw/WiresAndCircuits-OLD/blob/new-code/COPYING.LESSER) | 
@@ -122,8 +124,6 @@ Mod Thread | Source Repository | License | Notes
 [SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown 
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
-[TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1](https://github.com/nallar/TickThreading/blob/master/LICENSE)
-[TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
