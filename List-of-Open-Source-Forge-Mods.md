@@ -3,7 +3,7 @@ See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 ### Open source
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
-[BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPL](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
+[BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/Camping-Mod) |  [LGPLv3](https://github.com/Rikmuld/Camping-Mod/blob/master/COPYING)
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java)
 [Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
@@ -18,6 +18,7 @@ Mod Thread | Source Repository | License | Notes
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
+[Immibis's Mods](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
 [Jarmod2CoreMod](https://github.com/agaricusb/Jarmod2Coremod) | [GitHub](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | Coremod
@@ -61,7 +62,7 @@ Mod Thread | Source Repository | License | Notes
 [ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/ArmorStatusHUD/blob/master/resources/LICENSE) | BaseMod
 [AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://www.atomicstryker.net/) | [Google Code](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) | [License] (http://www.atomicstryker.net/about.html) |  
 [Atum: Journey Into The Sands](http://www.minecraftforum.net/topic/1756783-) | [GitHub](https://github.com/rebelkeithy/atum) | unknown |  
-[Barrels](http://www.minecraftforum.net/topic/1694276) |  | unknown |
+[Barrels](http://www.minecraftforum.net/topic/1694276) | [Minecraft Forums](http://www.minecraftforum.net/topic/1694276) | unknown |
 [BetterStorage](http://www.minecraftforum.net/topic/1548203-) | [GitHub](https://github.com/copyboy/mod_BetterStorage) | unknown |  
 [Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
 [BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
