@@ -36,7 +36,7 @@ Mod Thread | Source Repository | License | Notes
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
 [Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
-[Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [GPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING)
+[Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING)
 [Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [GPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING)
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [Creative Commons Attribution-ShareAlike 3.0 Unported License](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
