@@ -14,7 +14,7 @@ Mod Thread | Source Repository | License | Notes
 [Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
 [BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
 [Biotech](http://wiki.universalelectricity.com/biotech) | [GitHub](https://github.com/liquidgithub/Biotech) |  [Modified MMPL](https://github.com/liquidgithub/Biotech/blob/master/README.md)
-[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | [License](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
+[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPL](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
