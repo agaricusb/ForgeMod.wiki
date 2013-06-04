@@ -58,7 +58,7 @@ Mod Thread | Source Repository | License | Notes
 [AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
 [Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
 [Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
-[ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/ArmorStatusHUD/blob/master/resources/LICENSE) | BaseMod
+[ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/ArmorStatusHUD/blob/master/resources/LICENSE) | BaseMod
 [AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://www.atomicstryker.net/) | [Google Code](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) | [License] (http://www.atomicstryker.net/about.html) |  
 [Atum: Journey Into The Sands](http://www.minecraftforum.net/topic/1756783-) | [GitHub](https://github.com/rebelkeithy/atum) | unknown |  
 [Barrels](http://www.minecraftforum.net/topic/1694276) |  | unknown |
@@ -66,7 +66,7 @@ Mod Thread | Source Repository | License | Notes
 [Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
 [BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
 [Biotech](http://wiki.universalelectricity.com/biotech) | [GitHub](https://github.com/liquidgithub/Biotech) |  [Modified MMPL](https://github.com/liquidgithub/Biotech/blob/master/README.md)
-[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
+[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
 [BlockUsage](https://github.com/Maeyanie/BlockUsage) | [GitHub](https://github.com/Maeyanie/BlockUsage) | unknown 
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
@@ -79,7 +79,7 @@ Mod Thread | Source Repository | License | Notes
 [Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | unknown | 
 [CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
 [Dimensional Doors](http://www.minecraftforum.net/topic/1650007-) | [GitHub](https://github.com/StevenRS11/DimDoors) | unknown
-[DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
+[DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
 [DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
 [Electric Expansion](http://www.minecraftforum.net/topic/1626915-) | [GitHub](https://github.com/Alex-hawks/Electric-Expansion) | [It's My Stuff License](https://github.com/Alex-hawks/Electric-Expansion/blob/master/Mod%20License.txt) 
@@ -87,12 +87,12 @@ Mod Thread | Source Repository | License | Notes
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [CC BY-SA 3.0](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
-[FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
+[FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
 [Generic Mod](http://www.minecraftforge.net/wiki/Generic_Mod‎) | [GitHub](https://github.com/havvy/Generic-Mod) | unknown
 [Greg's Lighting](http://www.minecraftforum.net/topic/1357011-) | [GitHub](https://github.com/CannibalVox/GregsLighting) | unknown | 
 [GuiAPI](http://www.minecraftforum.net/topic/612536-) | [GitHub](https://github.com/ShaRose/GuiAPI) | unknown |  Coremod
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
-[IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) |  [CC BY-NC-SA 3.0](https://github.com/bspkrs/IngameInfo/blob/master/resources/LICENSE) | BaseMod
+[IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) | unknown / resources: [CC BY-NC-SA 3.0] (https://github.com/bspkrs/IngameInfo/blob/master/resources/LICENSE) | BaseMod
 [ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
 [LavaBukkit](https://github.com/immibis/LavaBukkit) | [GitHub](https://github.com/immibis/LavaBukkit) | unknown
 [LittleBlocks](http://slimevoid.net/littleblocks/) | [GitHub](https://github.com/SlimeVoid/LittleBlocks-FML) | unknown
@@ -123,11 +123,11 @@ Mod Thread | Source Repository | License | Notes
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
 [SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown 
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
-[StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
+[StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [CC BY-NC-SA 3.0 ](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
-[TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
+[TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
 [Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
 [Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
 [Xhamolk's Advanced Crafting Table (XACT)](http://www.minecraftforum.net/topic/1551715-) | [GitHub](https://github.com/Xhamolk/XACT) | unknown
