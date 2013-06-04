@@ -38,6 +38,7 @@ Mod Thread | Source Repository | License | Notes
 [Plugins for Forestry](http://www.minecraftforum.net/topic/1253666-) | [GitHub](https://github.com/denoflionsx/PluginsForForestry) | [WTFPLv2] (http://www.minecraftforum.net/topic/1253666-152forgeplugins-for-forestry-3x-wiki-now-updated/)
 [PowerConverters-RPModule](https://github.com/OvertJaguar/PowerConverters-RPModule) | [GitHub](https://github.com/OvertJaguar/PowerConverters-RPModule) | [MIT](https://github.com/OvertJaguar/PowerConverters-RPModule/blob/master/LICENSE) 
 [Project Bench](http://www.minecraftforum.net/topic/1550010-) | [GitHub](https://github.com/bau5/ProjectBench) | [LGPLv3](https://github.com/bau5/ProjectBench/blob/master/Licensing-lesser.txt) 
+[Project Zulu](http://www.minecraftforum.net/topic/1468127-) | [GitHub](https://github.com/ProjectZulu/Project-Zulu) | [Apache License 2.0](https://github.com/ProjectZulu/Project-Zulu/blob/master/README.md)  
 [SlimevoidLib](https://github.com/SlimeVoid/SlimevoidLibrary) | [GitHub](https://github.com/SlimeVoid/SlimevoidLibrary) | [LGPL](https://github.com/SlimeVoid/SlimevoidLibrary/blob/master/README.md) 
 [TerraFirmaCraft](http://www.minecraftforum.net/topic/913258-) | [GitHub](https://github.com/Deadrik/TFCraft) | [GPLv3](https://github.com/Deadrik/TFCraft/blob/master/license.txt)
 [THX Helicopter Mod](http://www.minecraftforum.net/topic/763209-) | [GitHub](https://github.com/theoxylo/minecraft_mod_thx) | [MIT](https://github.com/theoxylo/minecraft_mod_thx/blob/master/README.txt#L328)
@@ -115,7 +116,6 @@ Mod Thread | Source Repository | License | Notes
 [PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
 [Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
 [Pixelmon](http://www.minecraftforum.net/topic/1276311-) | [GitHub](https://github.com/MrMasochism/Pixelmon) | unknown
-[Project Zulu](http://www.minecraftforum.net/topic/1468127-) | [GitHub](https://github.com/ProjectZulu/Project-Zulu) | [Apache License 2.0](https://github.com/ProjectZulu/Project-Zulu/blob/master/README.md)  
 [Scottish Biomes](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [GitHub](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [Public domain](https://github.com/ScottKillen/Minecraft-ScottishBiomes/blob/master/readme.md) | Reference mod for developers
 [Seacraft](https://github.com/AbrarSyed/SeaCraft) | [GitHub](https://github.com/AbrarSyed/SeaCraft) | unknown
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
