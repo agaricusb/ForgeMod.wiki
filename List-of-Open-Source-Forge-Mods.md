@@ -90,6 +90,7 @@ Mod Thread | Source Repository | License | Notes
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
 [FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
 [Generic Mod](http://www.minecraftforge.net/wiki/Generic_Mod‎) | [GitHub](https://github.com/havvy/Generic-Mod) | unknown
+[GotoLink's Updates](http://www.minecraftforum.net/topic/1651891-) | [GitHub](https://github.com/GotoLink?tab=repositories) | unknown
 [Greg's Lighting](http://www.minecraftforum.net/topic/1357011-) | [GitHub](https://github.com/CannibalVox/GregsLighting) | unknown | 
 [GuiAPI](http://www.minecraftforum.net/topic/612536-) | [GitHub](https://github.com/ShaRose/GuiAPI) | unknown |  Coremod
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
