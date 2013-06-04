@@ -1,113 +1,108 @@
 See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 
-Mod | License | Thread
---- | --- | ---
-[Additional BuildCraft Objects](href="https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) |  |  
-[AdvancedPowerManagement](https://github.com/pantheis/AdvancedPowerManagement) |  |  
-[Additional Crafting](https://github.com/chibill/AdditionalCrafting.git) |  |  
-[Anarchys Vanity Blocks](https://github.com/AnarchySage/Vanityblocksmod) |  |  
-[ArmorStatusHUD (BaseMod)](https://github.com/bspkrs/ArmorStatusHUD) |  |  
-[Assembly Line (UE/IC2)](https://github.com/briman0094/Assembly-Line) |  |  
-[AtomicCraft](https://github.com/TrainerGuy22/AtomicCraft) |  |  
-[AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) |  |  
-[Atum](https://github.com/rebelkeithy/atum) |  |  
-[Barrels](http://www.minecraftforum.net/topic/1694276-the-barrels-mod) |  |  
-[BetterStorage](https://github.com/copyboy/mod_BetterStorage) |  |  
-[Biomes O' Plenty](https://github.com/ted80/BiomesOPlenty) | unknown | 
-[BOP Integration](https://github.com/futureamnet/BOP-Integration) | unknown | 
-[Biotech](https://github.com/liquidgithub/Biotech) |  |  
-[BlockBreaker (formerly Connected Destruction)](https://github.com/bspkrs/BlockBreaker) |  |  
-[Boxes](https://github.com/Matchlighter/Boxes) |  |  
-[BuildCraft](https://github.com/BuildCraft/BuildCraft) |  |  
-[BukkitForge](https://github.com/keepcalm/BukkitForge) |  |  
-[Camping Mod](https://github.com/Rikmuld/Camping-Mod) |  |  
-[Carpenter's Slope](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) |  |  
-[ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  |  
-[CoFHLib](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
-[Compact Solars](https://github.com/cpw/compactsolars) |  |  
-[Compact Mobs](https://github.com/itsZN/CompactMobs) |  |  
-[Compact Windmills](https://github.com/Aroma1997/CompactWindmills) | [GPL v3](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
-[Complex Machines](https://github.com/pixlepix/complexmachines) | unknown | 
-[CraftGuide](https://github.com/Uristqwerty/CraftGuide) |  |  
-[CrystalAlchemy](https://github.com/JamEngulfer/crystal-alchemy) |  |  
-[Chococraft](https://github.com/ArnoSaxena/chococraft) | unknown | 
-[DebugHack (Disables F3 screen, simple mod in Scala)](https://github.com/RainWarrior/DebugHack) |  |  
-[DirectionHUD (BaseMod)](https://github.com/bspkrs/DirectionHUD) |  |  
-[DreamLand](https://github.com/JennyLeeP/JLPModJam) |  |  
-[DynmapForge](https://github.com/webbukkit/DynmapForge) |  |  
-[Easy Crafting](https://github.com/LepkoQQ/EasyCrafting) |  |  
-[Elemental Sciences](https://github.com/jezzadabomb338/ElementalSciences) | [GPL](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING) | 
-[Elemental Tinkerer](https://github.com/Vazkii/ElementalTinkerer) |  |  
-[Enhanced Portals](https://github.com/ShadedDimension/enhanced-portals) |  |  
-[Equivalent Exchange 3](https://github.com/pahimar/Equivalent-Exchange-3) |  |  
-[ExtrabiomesXL 3](https://github.com/ExtrabiomesXL/ExtrabiomesXL) |  |  
-[Flan's Mod](https://github.com/FlansMods/FlansMod) |  |  
-[FlatBedrock](https://github.com/powercrystals/FlatBedrock) |  |  
-[FloatingRuins](https://github.com/bspkrs/FloatingRuins) |  |  
-[ForgeBackup](https://github.com/monoxide0184/ForgeBackup) |  |  
-[Forge Essentials](https://github.com/ForgeEssentials/ForgeEssentialsMain) |  |  
-[Generic Mod](https://github.com/havvy/Generic-Mod) |  |  
-[GraveStone mod](https://github.com/NightKosh/GraveStone-mod) |  |  
-[Greg's Lighting](https://github.com/CannibalVox/GregsLighting) | unknown | 
-[GuiAPI (CoreMod)](https://github.com/ShaRose/GuiAPI) |  |  
-[Jarmod2CoreMod)](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | 
-[TerraFirmaCraft](https://github.com/Deadrik/TFCraft) |  |  
-[TickThreading](https://github.com/nallar/TickThreading) |  |
-[TickProfiler](https://github.com/nallar/TickProfiler) | [LGPL v3](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
-[THX Helicopter Mod](https://github.com/theoxylo/minecraft_mod_thx) |  |  
-[HighlightTips](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
-[Industrial SpaceCraft](https://bitbucket.org/isc1/isc1pub/src) |  |  
-[Inventory Tweaks](https://github.com/Lordmau5/InventoryTweaks) |  |  
-[Inficraft](https://github.com/mDiyo/Inficraft) |  |  
-[IngameInfo (BaseMod)](https://github.com/bspkrs/IngameInfo) |  |  
-[Iron Chests](https://github.com/cpw/ironchest) |  |  
-[ItemSearch](https://bitbucket.org/briman0094/itemsearch) |  |  
-[LiquidUU](https://github.com/narc0tiq/LiquidUU) |  |  
-[LogisticPipes](https://github.com/RS485/LogisticsPipes) |  |  
-[LuaForge](https://github.com/tiin57/LuaForge) |  |  
-[Metallurgy3](https://github.com/RebelKeithy/Metallurgy3) | unknown | 
-[MapWriter](https://github.com/daveyliam/mapwriter]) | unknown | [Thread](http://www.minecraftforum.net/topic/1570989-151-forge-mapwriter-an-open-source-mini-map) |  |  
-[MAtmos](https://github.com/Hurricaaane/MAtmos) |  |  
-[MCPC-Plus (BaseMod)](https://github.com/MinecraftPortCentral/MCPC-Plus) |  |  
-[Minechem](https://github.com/perky/Minechem) |  |  
-[Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-151-sspsmp-minecraft-comes-alive-v331-23-languages) |  |  
-[MineFactoryReloaded](https://github.com/powercrystals/MineFactoryReloaded) |  |  
-[MineFluence(Breed your own bacterias!!)](https://github.com/IonianCupcake/MineFluence) |  |  
-[MineForever](https://bitbucket.org/briman0094/mineforever) |  |  
-[MineTech+](https://github.com/aronthor/MineTech) |  |  
-[MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
-[ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
-[MobTalker](https://github.com/fls81245/Minecraft_MobTalker) |  |  
-[Modular Force Field System](https://bitbucket.org/SeargeDP/modularforcefieldsystem) |  |  
-[Modular Powersuits (partially written in Scala)](https://github.com/MachineMuse/MachineMusePowersuits) |  |  
-[Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) |  |  
-[MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) |  |  
-[NanoCircuitMod](https://github.com/CyanideX/NCM) |  |  
-[Natura](https://github.com/mDiyo/Natura) |  |  
-[NEIAddons](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
-[NetherOres](https://github.com/powercrystals/NetherOres) |  |  
-[NumiRP](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
-[OreDupeFix](https://github.com/agaricusb/OreDupeFix) |  |  
-[Painter's Flower Pot](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) |  |  
-[Petroleum Generator](https://github.com/chrisduran/petroleumgenerator) |  |  
-[PlaceholderBlocks](https://github.com/agaricusb/PlaceholderBlocks) | [BSD](https://github.com/agaricusb/PlaceholderBlocks/blob/master/LICENSE) | 
-[PlasmaCraft](https://github.com/Malkierian/PlasmaCraft) |  |  
-[Plugins for Forestry](https://github.com/denoflionsx/PluginsForForestry) |  |  
-[Power Converters](https://github.com/powercrystals/PowerConverters) |  |  
-[Project Bench](https://github.com/bau5/ProjectBench) |  |  
-[Project Zulu](https://github.com/ProjectZulu/Project-Zulu) |  |  
-[Scottish Biomes (Reference mod for developers)](https://github.com/ScottKillen/Minecraft-ScottishBiomes) |  |  
-[SecretRoomsMod](https://github.com/AbrarSyed/SecretRoomsMod-forge) |  |  
-[ServerMod](https://github.com/richardg867/ServerMod) |  |  
-[StargateTech](https://github.com/LordFokas/StargateTech) |  |  
-[StatusEffectHUD (BaseMod)](https://github.com/bspkrs/StatusEffectHUD) |  |  
-[Telicraft](https://github.com/telinc1/Telicraft) |  |  
-[Tinkers' Construct](https://github.com/mDiyo/TinkersConstruct) |  |  
+Mod Thread | Source Repository | License | Notes
+--- | --- | --- | --- 
+[Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | 
+[AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
+[Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
+[Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
+[ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | unknown | BaseMod
+[AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://www.atomicstryker.net/) | [Google Code](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) | unknown |  
+[Atum: Journey Into The Sands](http://www.minecraftforum.net/topic/1756783-) | [GitHub](https://github.com/rebelkeithy/atum) | unknown |  
+[Barrels](http://www.minecraftforum.net/topic/1694276) |  | unknown |
+[BetterStorage](http://www.minecraftforum.net/topic/1548203-) | [GitHub](https://github.com/copyboy/mod_BetterStorage) | unknown |  
+[Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
+[BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
+[Biotech](http://wiki.universalelectricity.com/biotech) | [GitHub](https://github.com/liquidgithub/Biotech) |  [Modified MMPL](https://github.com/liquidgithub/Biotech/blob/master/README.md)
+[BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | unknown | formerly Connected Destruction
+[Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
+[BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
+[BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPL](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
+[Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/Camping-Mod) |  [GPLv3](https://github.com/Rikmuld/Camping-Mod/blob/master/COPYING)
+[Carpenter's Slope](http://www.minecraftforum.net/topic/1790919-) | [Dropbox](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) | unknown
+[ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  | unknown
+[CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
+[Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java)
+[Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown 
+[Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
+[Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | unknown | 
+[CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
+[CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [GPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING)  
+[Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | unknown | 
+[DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
+[DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown | BaseMod
+[DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [GPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING)
+[DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
+[Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
+[Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [GPL](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING) | 
+[Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
+[Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [GPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING)
+[Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [GPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING)
+[ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [Creative Commons Attribution-ShareAlike 3.0 Unported License](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
+[Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
+[FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
+[FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | unknown
+[ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [License](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
+[Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
+[Generic Mod](http://www.minecraftforge.net/wiki/Generic_Mod‎) | [GitHub](https://github.com/havvy/Generic-Mod) | unknown
+[GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [GPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING)
+[Greg's Lighting](http://www.minecraftforum.net/topic/1357011-) | [GitHub](https://github.com/CannibalVox/GregsLighting) | unknown | 
+[GuiAPI](http://www.minecraftforum.net/topic/612536-) | [GitHub](https://github.com/ShaRose/GuiAPI) | unknown |  Coremod
+[Jarmod2CoreMod](https://github.com/agaricusb/Jarmod2Coremod) | [GitHub](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | Coremod
+[TerraFirmaCraft](http://www.minecraftforum.net/topic/913258-) | [GitHub](https://github.com/Deadrik/TFCraft) | [GPLv3](https://github.com/Deadrik/TFCraft/blob/master/license.txt)
+[TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1](https://github.com/nallar/TickThreading/blob/master/LICENSE)
+[TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
+[THX Helicopter Mod](http://www.minecraftforum.net/topic/763209-) | [GitHub](https://github.com/theoxylo/minecraft_mod_thx) | [MIT](https://github.com/theoxylo/minecraft_mod_thx/blob/master/README.txt)
+[HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
+[Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
+[Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
+[IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) |  unknown | BaseMod
+[Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
+[ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [BitBucket](https://bitbucket.org/briman0094/itemsearch) | unknown
+[LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) 
+[LogisticPipes](http://ci.thezorro266.com/job/LogisticsPipes/) | [GitHub](https://github.com/RS485/LogisticsPipes) | [MMPL](https://github.com/RS485/LogisticsPipes/blob/MC-1.5/README.md)  
+[LuaForge](http://www.computercraft.info/forums2/index.php?/topic/5488-147-luaforge-complete-rewrite/) | [GitHub](https://github.com/tiin57/LuaForge) | unknown
+[Metallurgy3](http://www.minecraftforum.net/topic/744918-) | [GitHub](https://github.com/RebelKeithy/Metallurgy3) | unknown | 
+[MapWriter](http://www.minecraftforum.net/topic/1570989-) | [GitHub](https://github.com/daveyliam/mapwriter]) | unknown 
+[MAtmos](http://www.minecraftforum.net/topic/379925-) | [GitHub](https://github.com/Hurricaaane/MAtmos) |  [WTFPLv2](https://github.com/Hurricaaane/MAtmos/blob/master/README.md)
+[MCPC-Plus](http://www.mcportcentral.co.za/) | [GitHub](https://github.com/MinecraftPortCentral/MCPC-Plus) |  [LGPLv3](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/LGPL.txt), [LGPLv2.1](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/LICENSE-fml.txt), [MMPL](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/MinecraftForge-License.txt) | Forge/Bukkit/Spigot server implementation
+[Minechem](http://www.minecraftforum.net/topic/988773-) | [GitHub](https://github.com/perky/Minechem) | [Creative Commons Attribution-ShareAlike 3.0 Unported](https://github.com/perky/Minechem/blob/master/README.md)  
+[Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
+[MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
+[MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
+[MineForever](http://www.minecraftforum.net/topic/1675882-) | [BitBucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/COPYING.LESSER?at=master)
+[MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
+[MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
+[ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
+[MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown
+[Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [BitBucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
+[Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
+[Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [License](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
+[MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [LGPLv3](https://github.com/RainWarrior/MT100/blob/master/COPYING.LESSER)
+[Natura](http://www.minecraftforum.net/topic/1753754-) | [GitHub](https://github.com/mDiyo/Natura) | unknown
+[NEIAddons](http://www.minecraftforum.net/topic/1803460-) | [GitHub](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
+[NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
+[NumiRP](http://forum.feed-the-beast.com/threads/1-5-2-numirp.22233/) | [GitHub](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
+[OreDupeFix](https://github.com/agaricusb/OreDupeFix) | [GitHub](https://github.com/agaricusb/OreDupeFix) | [BSD](https://github.com/agaricusb/OreDupeFix/blob/master/LICENSE)  
+[Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
+[Petroleum Generator](http://forum.feed-the-beast.com/threads/petroleum-generator-a-forestry-esque-bc-ic-crossover-mod.2246/) | [GitHub](https://github.com/chrisduran/petroleumgenerator) |  [GPLv3](https://github.com/chrisduran/petroleumgenerator/blob/master/LICENCE)
+[PlaceholderBlocks](https://github.com/agaricusb/PlaceholderBlocks) | [GitHub](https://github.com/agaricusb/PlaceholderBlocks) | [BSD](https://github.com/agaricusb/PlaceholderBlocks/blob/master/LICENSE) | 
+[PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | https://github.com/Malkierian/PlasmaCraft) |  unknown
+[Plugins for Forestry](http://www.minecraftforum.net/topic/1253666-) | [GitHub](https://github.com/denoflionsx/PluginsForForestry) | [WTFPL](http://www.minecraftforum.net/topic/1253666-152forgeplugins-for-forestry-3x-wiki-now-updated/)
+[Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
+[Project Bench](http://www.minecraftforum.net/topic/1550010-) | [GitHub](https://github.com/bau5/ProjectBench) | [LGPLv3](https://github.com/bau5/ProjectBench/blob/master/Licensing-lesser.txt) 
+[Project Zulu](http://www.minecraftforum.net/topic/1468127-) | [GitHub](https://github.com/ProjectZulu/Project-Zulu) | [Apache License 2.0](https://github.com/ProjectZulu/Project-Zulu/blob/master/README.md)  
+[Scottish Biomes](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [GitHub](https://github.com/ScottKillen/Minecraft-ScottishBiomes) | [Public domain](https://github.com/ScottKillen/Minecraft-ScottishBiomes/blob/master/readme.md) | Reference mod for developers
+[SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
+[StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
+[StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown |  BaseMod
+[Telicraft](http://www.minecraftforum.net/topic/1617944-) | [GitHub](https://github.com/telinc1/Telicraft) |  [LGPLv3](https://github.com/telinc1/Telicraft/blob/master/COPYING.LESSER)
+[Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
 [Thaumic Tinkerer](https://github.com/Vazkii/ThaumicTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
-[ThirstMod](https://github.com/tarun1998/ThirstMod) |  |  
-[TreeCapitator (CoreMod)](https://github.com/bspkrs/TreeCapitator) |  |  
-[Tutorial by TarzanBuzzyMan (demonstrates use of TESR and ISBRH)](https://github.com/TarzanBuzzyMan/tutorial) |  |  
-[Universal Electricity](https://github.com/calclavia/Universal-Electricity) |  |  
-[Weeping Angels](https://github.com/ynohtna92/weepingAngels) |  |  
-[Xhamolk's Advanced Crafting Table (XACT)](https://github.com/Xhamolk/XACT) |  |  
-[ZornCo Mods](https://github.com/ZornTaov/zornco) |  |  
+[ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
+[TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | unknown |  Coremod
+[Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
+[Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
+[Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
+[Xhamolk's Advanced Crafting Table (XACT)](http://www.minecraftforum.net/topic/1551715-) | [GitHub](https://github.com/Xhamolk/XACT) | unknown
+[ZornCo Mods](https://github.com/ZornTaov/zornco) | [GitHub](https://github.com/ZornTaov/zornco) | unknown  
