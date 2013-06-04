@@ -6,7 +6,7 @@ Mod Thread | Source Repository | License | Notes
 [AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
 [Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
 [Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
-[ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | unknown | BaseMod
+[ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | [License](https://github.com/bspkrs/ArmorStatusHUD/blob/master/resources/LICENSE) | BaseMod
 [AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://www.atomicstryker.net/) | [Google Code](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) | unknown |  
 [Atum: Journey Into The Sands](http://www.minecraftforum.net/topic/1756783-) | [GitHub](https://github.com/rebelkeithy/atum) | unknown |  
 [Barrels](http://www.minecraftforum.net/topic/1694276) |  | unknown |
