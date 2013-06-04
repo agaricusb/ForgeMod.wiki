@@ -70,7 +70,7 @@ Mod Thread | Source Repository | License | Notes
 [MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
-[MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown
+[MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown | BaseMod
 [Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
 [Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
 [Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [License](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
