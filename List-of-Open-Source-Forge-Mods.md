@@ -3,6 +3,7 @@ See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | 
+[AdditionalPipesBC)(https://github.com/tcooc/AdditionalPipesBC) | [GitHub](https://github.com/tcooc/AdditionalPipesBC) | unknown
 [AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
 [Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
 [Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
@@ -91,6 +92,7 @@ Mod Thread | Source Repository | License | Notes
 [NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
 [NumiRP](http://forum.feed-the-beast.com/threads/1-5-2-numirp.22233/) | [GitHub](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
 [OreDupeFix](https://github.com/agaricusb/OreDupeFix) | [GitHub](https://github.com/agaricusb/OreDupeFix) | [BSD](https://github.com/agaricusb/OreDupeFix/blob/master/LICENSE)  
+[OpenCCSensors](http://www.computercraft.info/forums2/index.php?/topic/5996-151152-cc-152153-openccsensors/) | [GitHub](https://github.com/Cloudhunter/OpenCCSensors) | [MIT](https://github.com/Cloudhunter/OpenCCSensors/blob/master/LICENSE)
 [PatchEngine](https://github.com/MazeXD/PatchEngine) | [GitHub](https://github.com/MazeXD/PatchEngine) | unknown | Coremod
 [Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
 [Petroleum Generator](http://forum.feed-the-beast.com/threads/petroleum-generator-a-forestry-esque-bc-ic-crossover-mod.2246/) | [GitHub](https://github.com/chrisduran/petroleumgenerator) |  [GPLv3](https://github.com/chrisduran/petroleumgenerator/blob/master/LICENCE)
