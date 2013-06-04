@@ -29,6 +29,7 @@ Mod Thread | Source Repository | License | Notes
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
 [ModPLC](http://www.minecraftforum.net/topic/1594223-) | [GitHub](https://github.com/magnifikus/modPLC) | [LGPLv3](https://github.com/magnifikus/modPLC/blob/master/COPYING.LESSER) 
 [Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3+](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
+[Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [BSD](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
 [MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [GPLv3+ with MC and Forge linking exception](https://github.com/RainWarrior/MT100/blob/master/LICENSE)
 [OreDupeFix](https://github.com/agaricusb/OreDupeFix) | [GitHub](https://github.com/agaricusb/OreDupeFix) | [BSD](https://github.com/agaricusb/OreDupeFix/blob/master/LICENSE)  
 [OpenCCSensors](http://www.computercraft.info/forums2/index.php?/topic/5996-151152-cc-152153-openccsensors/) | [GitHub](https://github.com/Cloudhunter/OpenCCSensors) | [MIT](https://github.com/Cloudhunter/OpenCCSensors/blob/master/LICENSE)
@@ -104,7 +105,6 @@ Mod Thread | Source Repository | License | Notes
 [MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown | BaseMod
 [Modular Force Field System v3](http://universalelectricity.com/mffs/) | [GitHub](https://github.com/calclavia/Modular-Force-Field-System) | [Calclavia Restricted Public License](https://github.com/calclavia/Modular-Force-Field-System/blob/master/README.md) | 
 [Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
-[Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [License](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
 [Natura](http://www.minecraftforum.net/topic/1753754-) | [GitHub](https://github.com/mDiyo/Natura) | unknown
 [NEIAddons](http://www.minecraftforum.net/topic/1803460-) | [GitHub](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
 [NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
