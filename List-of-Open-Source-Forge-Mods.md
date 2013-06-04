@@ -42,7 +42,7 @@ Mod Thread | Source Repository | License | Notes
 [Flan's Mod](http://www.minecraftforum.net/topic/182918-) | [GitHub](https://github.com/FlansMods/FlansMod) |  unknown
 [FlatBedrock](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/FlatBedrock) | unknown
 [FloatingRuins](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/FloatingRuins) | [CC BY-NC-SA 3.0](https://github.com/bspkrs/FloatingRuins/blob/master/resources/LICENSE)
-[ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [License](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
+[ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [MIT](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [Generic Mod](http://www.minecraftforge.net/wiki/Generic_Mod‎) | [GitHub](https://github.com/havvy/Generic-Mod) | unknown
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [GPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING)
