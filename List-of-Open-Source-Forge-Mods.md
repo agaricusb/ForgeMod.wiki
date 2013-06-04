@@ -58,7 +58,7 @@ Mod Thread | Source Repository | License | Notes
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
 [IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) |  unknown | BaseMod
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
-[ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [BitBucket](https://bitbucket.org/briman0094/itemsearch) | unknown
+[ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
 [LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) 
 [LogisticPipes](http://ci.thezorro266.com/job/LogisticsPipes/) | [GitHub](https://github.com/RS485/LogisticsPipes) | [MMPL](https://github.com/RS485/LogisticsPipes/blob/MC-1.5/README.md)  
 [LuaForge](http://www.computercraft.info/forums2/index.php?/topic/5488-147-luaforge-complete-rewrite/) | [GitHub](https://github.com/tiin57/LuaForge) | unknown
@@ -70,12 +70,12 @@ Mod Thread | Source Repository | License | Notes
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
 [MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
 [MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
-[MineForever](http://www.minecraftforum.net/topic/1675882-) | [BitBucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/COPYING.LESSER?at=master)
+[MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/COPYING.LESSER?at=master)
 [MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
 [MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown
-[Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [BitBucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
+[Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
 [Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
 [Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [License](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
 [MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [LGPLv3](https://github.com/RainWarrior/MT100/blob/master/COPYING.LESSER)
@@ -87,7 +87,7 @@ Mod Thread | Source Repository | License | Notes
 [Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
 [Petroleum Generator](http://forum.feed-the-beast.com/threads/petroleum-generator-a-forestry-esque-bc-ic-crossover-mod.2246/) | [GitHub](https://github.com/chrisduran/petroleumgenerator) |  [GPLv3](https://github.com/chrisduran/petroleumgenerator/blob/master/LICENCE)
 [PlaceholderBlocks](https://github.com/agaricusb/PlaceholderBlocks) | [GitHub](https://github.com/agaricusb/PlaceholderBlocks) | [BSD](https://github.com/agaricusb/PlaceholderBlocks/blob/master/LICENSE) | 
-[PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | https://github.com/Malkierian/PlasmaCraft) |  unknown
+[PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
 [Plugins for Forestry](http://www.minecraftforum.net/topic/1253666-) | [GitHub](https://github.com/denoflionsx/PluginsForForestry) | [WTFPL](http://www.minecraftforum.net/topic/1253666-152forgeplugins-for-forestry-3x-wiki-now-updated/)
 [Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
 [Project Bench](http://www.minecraftforum.net/topic/1550010-) | [GitHub](https://github.com/bau5/ProjectBench) | [LGPLv3](https://github.com/bau5/ProjectBench/blob/master/Licensing-lesser.txt) 
