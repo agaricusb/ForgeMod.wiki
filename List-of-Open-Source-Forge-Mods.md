@@ -35,6 +35,7 @@ Mod Thread | Source Repository | License | Notes
 [OpenCCSensors](http://www.computercraft.info/forums2/index.php?/topic/5996-151152-cc-152153-openccsensors/) | [GitHub](https://github.com/Cloudhunter/OpenCCSensors) | [MIT](https://github.com/Cloudhunter/OpenCCSensors/blob/master/LICENSE)
 [Petroleum Generator](http://forum.feed-the-beast.com/threads/petroleum-generator-a-forestry-esque-bc-ic-crossover-mod.2246/) | [GitHub](https://github.com/chrisduran/petroleumgenerator) |  [GPLv3](https://github.com/chrisduran/petroleumgenerator/blob/master/LICENCE)
 [PlaceholderBlocks](https://github.com/agaricusb/PlaceholderBlocks) | [GitHub](https://github.com/agaricusb/PlaceholderBlocks) | [BSD](https://github.com/agaricusb/PlaceholderBlocks/blob/master/LICENSE) | 
+[Plugins for Forestry](http://www.minecraftforum.net/topic/1253666-) | [GitHub](https://github.com/denoflionsx/PluginsForForestry) | [WTFPL](http://www.minecraftforum.net/topic/1253666-152forgeplugins-for-forestry-3x-wiki-now-updated/)
 [PowerConverters-RPModule](https://github.com/OvertJaguar/PowerConverters-RPModule) | [GitHub](https://github.com/OvertJaguar/PowerConverters-RPModule) | [MIT](https://github.com/OvertJaguar/PowerConverters-RPModule/blob/master/LICENSE) 
 [Project Bench](http://www.minecraftforum.net/topic/1550010-) | [GitHub](https://github.com/bau5/ProjectBench) | [LGPLv3](https://github.com/bau5/ProjectBench/blob/master/Licensing-lesser.txt) 
 [SlimevoidLib](https://github.com/SlimeVoid/SlimevoidLibrary) | [GitHub](https://github.com/SlimeVoid/SlimevoidLibrary) | [LGPL](https://github.com/SlimeVoid/SlimevoidLibrary/blob/master/README.md) 
@@ -112,7 +113,6 @@ Mod Thread | Source Repository | License | Notes
 [PatchEngine](https://github.com/MazeXD/PatchEngine) | [GitHub](https://github.com/MazeXD/PatchEngine) | unknown | Coremod
 [Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
 [PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
-[Plugins for Forestry](http://www.minecraftforum.net/topic/1253666-) | [GitHub](https://github.com/denoflionsx/PluginsForForestry) | [WTFPL](http://www.minecraftforum.net/topic/1253666-152forgeplugins-for-forestry-3x-wiki-now-updated/)
 [Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
 [Pixelmon](http://www.minecraftforum.net/topic/1276311-) | [GitHub](https://github.com/MrMasochism/Pixelmon) | unknown
 [Project Zulu](http://www.minecraftforum.net/topic/1468127-) | [GitHub](https://github.com/ProjectZulu/Project-Zulu) | [Apache License 2.0](https://github.com/ProjectZulu/Project-Zulu/blob/master/README.md)  
