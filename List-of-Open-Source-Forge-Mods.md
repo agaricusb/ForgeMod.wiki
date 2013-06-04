@@ -34,7 +34,7 @@ Mod Thread | Source Repository | License | Notes
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [GPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING)
 [DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
-[Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [GPL](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING) | 
+[Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [GPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING)
 [Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [GPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING)
