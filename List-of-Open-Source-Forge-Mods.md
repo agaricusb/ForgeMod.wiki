@@ -66,7 +66,7 @@ Mod Thread | Source Repository | License | Notes
 [MapWriter](http://www.minecraftforum.net/topic/1570989-) | [GitHub](https://github.com/daveyliam/mapwriter) | unknown 
 [MAtmos](http://www.minecraftforum.net/topic/379925-) | [GitHub](https://github.com/Hurricaaane/MAtmos) |  [WTFPLv2](https://github.com/Hurricaaane/MAtmos/blob/master/README.md)
 [MCPC-Plus](http://www.mcportcentral.co.za/) | [GitHub](https://github.com/MinecraftPortCentral/MCPC-Plus) |  [LGPLv3](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/LGPL.txt), [LGPLv2.1](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/LICENSE-fml.txt), [MMPL](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/MinecraftForge-License.txt) | Forge/Bukkit/Spigot server implementation
-[Minechem](http://www.minecraftforum.net/topic/988773-) | [GitHub](https://github.com/perky/Minechem) | [Creative Commons Attribution-ShareAlike 3.0 Unported](https://github.com/perky/Minechem/blob/master/README.md)  
+[Minechem](http://www.minecraftforum.net/topic/988773-) | [GitHub](https://github.com/perky/Minechem) | [CC BY-SA 3.0](https://github.com/perky/Minechem/blob/master/README.md)  
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
 [MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
 [MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
