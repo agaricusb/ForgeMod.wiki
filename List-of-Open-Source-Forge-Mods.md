@@ -24,7 +24,7 @@ Mod Thread | Source Repository | License | Notes
 [ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  | unknown
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
-[Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | 
+[Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java)
 [Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown 
 [Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
