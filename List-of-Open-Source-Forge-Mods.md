@@ -23,7 +23,6 @@ Mod Thread | Source Repository | License | Notes
 [Jarmod2CoreMod](https://github.com/agaricusb/Jarmod2Coremod) | [GitHub](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | Coremod
 [Mekanism](http://www.minecraftforum.net/topic/1361286-) | [GitHub](https://github.com/aidancbrady/Mekanism) | [MIT](https://github.com/aidancbrady/Mekanism/blob/master/README.md)
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
-[MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3+ with restriction](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/License%20Template.txt?at=master)
 [MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
@@ -100,6 +99,7 @@ Mod Thread | Source Repository | License | Notes
 [MCPC-Plus](http://www.mcportcentral.co.za/) | [GitHub](https://github.com/MinecraftPortCentral/MCPC-Plus) |  [LGPLv3](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/LGPL.txt), [LGPLv2.1](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/LICENSE-fml.txt), [MMPL](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/MinecraftForge-License.txt) | Forge/Bukkit/Spigot server implementation
 [Minechem](http://www.minecraftforum.net/topic/988773-) | [GitHub](https://github.com/perky/Minechem) | [CC BY-SA 3.0](https://github.com/perky/Minechem/blob/master/README.md)  
 [MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
+[MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3+ with restriction](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/License%20Template.txt?at=master)
 [MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
 [MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown | BaseMod
 [Modular Force Field System v3](http://universalelectricity.com/mffs/) | [GitHub](https://github.com/calclavia/Modular-Force-Field-System) | [Calclavia Restricted Public License](https://github.com/calclavia/Modular-Force-Field-System/blob/master/README.md) | 
