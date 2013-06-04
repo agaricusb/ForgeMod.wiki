@@ -63,7 +63,7 @@ Mod Thread | Source Repository | License | Notes
 [LogisticPipes](http://ci.thezorro266.com/job/LogisticsPipes/) | [GitHub](https://github.com/RS485/LogisticsPipes) | [MMPL](https://github.com/RS485/LogisticsPipes/blob/MC-1.5/README.md)  
 [LuaForge](http://www.computercraft.info/forums2/index.php?/topic/5488-147-luaforge-complete-rewrite/) | [GitHub](https://github.com/tiin57/LuaForge) | unknown
 [Metallurgy3](http://www.minecraftforum.net/topic/744918-) | [GitHub](https://github.com/RebelKeithy/Metallurgy3) | unknown | 
-[MapWriter](http://www.minecraftforum.net/topic/1570989-) | [GitHub](https://github.com/daveyliam/mapwriter]) | unknown 
+[MapWriter](http://www.minecraftforum.net/topic/1570989-) | [GitHub](https://github.com/daveyliam/mapwriter) | unknown 
 [MAtmos](http://www.minecraftforum.net/topic/379925-) | [GitHub](https://github.com/Hurricaaane/MAtmos) |  [WTFPLv2](https://github.com/Hurricaaane/MAtmos/blob/master/README.md)
 [MCPC-Plus](http://www.mcportcentral.co.za/) | [GitHub](https://github.com/MinecraftPortCentral/MCPC-Plus) |  [LGPLv3](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/LGPL.txt), [LGPLv2.1](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/LICENSE-fml.txt), [MMPL](https://github.com/MinecraftPortCentral/MCPC-Plus/blob/master/resources/MinecraftForge-License.txt) | Forge/Bukkit/Spigot server implementation
 [Minechem](http://www.minecraftforum.net/topic/988773-) | [GitHub](https://github.com/perky/Minechem) | [Creative Commons Attribution-ShareAlike 3.0 Unported](https://github.com/perky/Minechem/blob/master/README.md)  
