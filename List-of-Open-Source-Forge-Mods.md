@@ -52,7 +52,7 @@ Mod Thread | Source Repository | License | Notes
 [TerraFirmaCraft](http://www.minecraftforum.net/topic/913258-) | [GitHub](https://github.com/Deadrik/TFCraft) | [GPLv3](https://github.com/Deadrik/TFCraft/blob/master/license.txt)
 [TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1](https://github.com/nallar/TickThreading/blob/master/LICENSE)
 [TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
-[THX Helicopter Mod](http://www.minecraftforum.net/topic/763209-) | [GitHub](https://github.com/theoxylo/minecraft_mod_thx) | [MIT](https://github.com/theoxylo/minecraft_mod_thx/blob/master/README.txt)
+[THX Helicopter Mod](http://www.minecraftforum.net/topic/763209-) | [GitHub](https://github.com/theoxylo/minecraft_mod_thx) | [MIT](https://github.com/theoxylo/minecraft_mod_thx/blob/master/README.txt#L328)
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
