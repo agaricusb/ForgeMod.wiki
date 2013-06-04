@@ -78,7 +78,7 @@ Mod Thread | Source Repository | License | Notes
 [Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
 [Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
 [Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [License](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
-[MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [LGPLv3](https://github.com/RainWarrior/MT100/blob/master/COPYING.LESSER)
+[MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [GPLv3+ with MC and Forge linking exception](https://github.com/RainWarrior/MT100/blob/master/COPYING.LESSER)
 [Natura](http://www.minecraftforum.net/topic/1753754-) | [GitHub](https://github.com/mDiyo/Natura) | unknown
 [NEIAddons](http://www.minecraftforum.net/topic/1803460-) | [GitHub](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
 [NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
