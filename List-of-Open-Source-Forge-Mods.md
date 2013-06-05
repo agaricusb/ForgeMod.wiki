@@ -72,7 +72,7 @@ Mod Thread | Source Repository | License | Notes
 [BlockBreaker](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/BlockBreaker) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/BlockBreaker/blob/master/resources/LICENSE) | formerly Connected Destruction
 [BlockUsage](https://github.com/Maeyanie/BlockUsage) | [GitHub](https://github.com/Maeyanie/BlockUsage) | unknown 
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
-[BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
+[BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL 1.0.1](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [Carpenter's Slope](http://www.minecraftforum.net/topic/1790919-) | [Dropbox](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) | unknown
 [ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  | unknown
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
