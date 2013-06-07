@@ -120,6 +120,7 @@ Mod Thread | Source Repository | License | Notes
 [NEIAddons](http://www.minecraftforum.net/topic/1803460-) | [GitHub](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
 [NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
 [NumiRP](http://forum.feed-the-beast.com/threads/1-5-2-numirp.22233/) | [GitHub](https://github.com/Numerios/NumiRP) | [MMPL](https://github.com/Numerios/NumiRP/blob/master/LICENSE.md) | 
+[OpenPeripheral](http://www.computercraft.info/forums2/index.php?/topic/13063-mc-152-cc-153-openperipheral/) | [GitHub](https://github.com/mikeemoo/OpenPeripheral) | unknown | ComputerCraft addon
 [PatchEngine](https://github.com/MazeXD/PatchEngine) | [GitHub](https://github.com/MazeXD/PatchEngine) | unknown | Coremod
 [Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
 [PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
