@@ -7,6 +7,7 @@ Mod Thread | Source Repository | License | Notes
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/Camping-Mod) |  [LGPLv3](https://github.com/Rikmuld/Camping-Mod/blob/master/COPYING)
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java)
 [Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
+[Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | [MIT](http://www.minecraftforum.net/topic/1774985-151forgeuecomplex-machines/) | 
 [CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [LGPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING.LESSER)  
 [DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
@@ -80,7 +81,6 @@ Mod Thread | Source Repository | License | Notes
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
 [Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown 
-[Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | unknown | 
 [CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
 [Dimensional Doors](http://www.minecraftforum.net/topic/1650007-) | [GitHub](https://github.com/StevenRS11/DimDoors) | unknown
 [DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
