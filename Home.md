@@ -2,6 +2,8 @@ ForgeMod - a Maven parent POM for developing Minecraft Forge mods
 
 See the README at https://github.com/agaricusb/ForgeMod for details how to setup your mod. 
 
+Also on this wiki: [[List of Open Source Forge Mods]]
+
 ## Benefits
 
 * Extremely fast setup and build - 15 seconds and 5 seconds are common (up to 120x-6x faster)
