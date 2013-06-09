@@ -3,6 +3,8 @@ See also:  http://www.minecraftforge.net/wiki/List_of_Open_Source_Forge_Mods
 ### Open source
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
+[Advanced Repulsion Systems](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | [IC2 Forum](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | [LGPLv3](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | source in jar
+[Advanced Machines](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [IC2 Forum](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [MIT](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | source in jar; IC2 addon
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/Camping-Mod) |  [LGPLv3](https://github.com/Rikmuld/Camping-Mod/blob/master/COPYING)
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java) | IC2 addon
@@ -11,6 +13,7 @@ Mod Thread | Source Repository | License | Notes
 [CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [LGPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING.LESSER)  
 [DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
+[Dimensional Anchors](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
 [Elemental Sciences](http://www.minecraftforum.net/topic/1590084-) | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Enhanced Books](http://www.minecraftforum.net/topic/1565833-) | [GitHub](https://github.com/aerobit/enhancedbooks) | [WTFPL v2](https://github.com/aerobit/EnhancedBooks/blob/master/LICENSE)
@@ -22,10 +25,14 @@ Mod Thread | Source Repository | License | Notes
 [Galacticraft](http://www.minecraftforum.net/topic/1687830-) | [GitHub](https://github.com/micdoodle8/Galacticraft) | [LGPLv3](https://github.com/micdoodle8/Galacticraft/blob/master/COPYING) | Coremod, new dimensions
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
-[Immibis's Mods](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
+[Immibis Core](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
+[Immibis Microblocks](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
+[Immibis Peripherals](http://www.computercraft.info/forums2/index.php?/topic/3728-) | [ComputerCraft Forum](http://www.computercraft.info/forums2/index.php?/topic/3728-mc-152-cc-152-immibiss-peripherals/) | [MIT](http://www.computercraft.info/forums2/index.php?/topic/3728-mc-152-cc-152-immibiss-peripherals/#License) | source in jar; ComputerCraft addon
+[InfiniTubes](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Jarmod2CoreMod](https://github.com/agaricusb/Jarmod2Coremod) | [GitHub](https://github.com/agaricusb/Jarmod2Coremod) | [BSD](https://github.com/agaricusb/Jarmod2Coremod/blob/master/LICENSE) | Coremod
+[LiquidXP](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [MAtmos](http://www.minecraftforum.net/topic/379925-) | [GitHub](https://github.com/Hurricaaane/MAtmos) |  [WTFPLv2](https://github.com/Hurricaaane/MAtmos/blob/master/README.md)
 [Mekanism](http://www.minecraftforum.net/topic/1361286-) | [GitHub](https://github.com/aidancbrady/Mekanism) | [MIT](https://github.com/aidancbrady/Mekanism/blob/master/README.md)
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
@@ -51,6 +58,7 @@ Mod Thread | Source Repository | License | Notes
 [Telicraft](http://www.minecraftforum.net/topic/1617944-) | [GitHub](https://github.com/telinc1/Telicraft) |  [LGPLv3](https://github.com/telinc1/Telicraft/blob/master/COPYING.LESSER)
 [TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickThreading/blob/master/LICENSE)
 [TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
+[TubeStuff](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
 [Wires and Circuits](http://www.minecraftforum.net/topic/1770603-) | [GitHub](https://github.com/dmillerw/WiresAndCircuits) | [LGPLv3](https://github.com/dmillerw/WiresAndCircuits-OLD/blob/new-code/COPYING.LESSER) | 
