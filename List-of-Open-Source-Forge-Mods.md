@@ -5,8 +5,8 @@ Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/Camping-Mod) |  [LGPLv3](https://github.com/Rikmuld/Camping-Mod/blob/master/COPYING)
-[Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java)
-[Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | 
+[Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java) | IC2 addon
+[Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | IC2 addon
 [Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | [MIT](http://www.minecraftforum.net/topic/1774985-151forgeuecomplex-machines/) with parts under [LGPLv3](https://github.com/pixlepix/complexmachines/blob/master/src/minecraft/pixlepix/complexmachines/client/render/item/RenderItemExtractor.java)| 
 [CrystalAlchemy](http://www.minecraftforum.net/topic/1707063-) | [GitHub](https://github.com/JamEngulfer/crystal-alchemy) | [LGPLv3](https://github.com/JamEngulfer/crystal-alchemy/blob/master/COPYING.LESSER)  
 [DebugHack](https://github.com/RainWarrior/DebugHack) | [GitHub](https://github.com/RainWarrior/DebugHack) | [MIT](https://github.com/RainWarrior/DebugHack/blob/master/debughack.scala) |  Disables F3 screen, simple mod in Scala
@@ -33,7 +33,7 @@ Mod Thread | Source Repository | License | Notes
 [MiscConfiguration](https://github.com/agaricusb/MiscConfiguration) | [GitHub](https://github.com/agaricusb/MiscConfiguration) | [BSD](https://github.com/agaricusb/MiscConfiguration/blob/master/LICENSE) 
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
 [ModPLC](http://www.minecraftforum.net/topic/1594223-) | [GitHub](https://github.com/magnifikus/modPLC) | [LGPLv3](https://github.com/magnifikus/modPLC/blob/master/COPYING.LESSER) 
-[Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3+](https://bitbucket.org/SeargeDP/modularforcefieldsystem)
+[Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3+](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | IC2 addon
 [Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [BSD](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
 [MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [GPLv3+ with MC and Forge linking exception](https://github.com/RainWarrior/MT100/blob/master/LICENSE)
 [OreDupeFix](https://github.com/agaricusb/OreDupeFix) | [GitHub](https://github.com/agaricusb/OreDupeFix) | [BSD](https://github.com/agaricusb/OreDupeFix/blob/master/LICENSE)  
@@ -58,9 +58,9 @@ Mod Thread | Source Repository | License | Notes
 ### Proprietary with source available / unknown
 Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
-[Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | 
-[AdditionalPipesBC](https://github.com/tcooc/AdditionalPipesBC) | [GitHub](https://github.com/tcooc/AdditionalPipesBC) | unknown
-[AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt)
+[Additional BuildCraft Objects](http://www.minecraftforum.net/topic/682821-) | [GitHub](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod) | [License](https://github.com/Flow86/Additional-Buildcraft-Objects-Mod/blob/master/README.md#License) | BuildCraft addon
+[AdditionalPipesBC](https://github.com/tcooc/AdditionalPipesBC) | [GitHub](https://github.com/tcooc/AdditionalPipesBC) | unknown | BuildCraft addon
+[AdvancedPowerManagement](http://forum.industrial-craft.net/index.php?page=Thread&threadID=7900) | [GitHub](https://github.com/pantheis/AdvancedPowerManagement) |  [License](https://github.com/pantheis/AdvancedPowerManagement/blob/master/LICENSE.txt) | IC2 addon
 [Additional Crafting](http://www.minecraftforum.net/topic/1820786-) | [GitHub](https://github.com/chibill/AdditionalCrafting.git) | unknown |  
 [Anarchys Vanity Blocks](http://www.minecraftforum.net/topic/1631527-) |[GitHub](https://github.com/AnarchySage/Vanityblocksmod) | unknown |  
 [ArmorStatusHUD](http://www.minecraftforum.net/topic/1114612-)| [GitHub](https://github.com/bspkrs/ArmorStatusHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/ArmorStatusHUD/blob/master/resources/LICENSE) | BaseMod
@@ -80,7 +80,7 @@ Mod Thread | Source Repository | License | Notes
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
-[Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown 
+[Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown | BuildCraft addon
 [CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
 [Dimensional Doors](http://www.minecraftforum.net/topic/1650007-) | [GitHub](https://github.com/StevenRS11/DimDoors) | unknown
 [DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
@@ -102,8 +102,8 @@ Mod Thread | Source Repository | License | Notes
 [ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
 [LavaBukkit](https://github.com/immibis/LavaBukkit) | [GitHub](https://github.com/immibis/LavaBukkit) | unknown
 [LittleBlocks](http://slimevoid.net/littleblocks/) | [GitHub](https://github.com/SlimeVoid/LittleBlocks-FML) | unknown
-[LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL 1.0.1](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) 
-[LogisticPipes](http://ci.thezorro266.com/job/LogisticsPipes/) | [GitHub](https://github.com/RS485/LogisticsPipes) | [MMPL](https://github.com/RS485/LogisticsPipes/blob/MC-1.5/README.md)  
+[LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL 1.0.1](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) | IC2 addon
+[LogisticPipes](http://ci.thezorro266.com/job/LogisticsPipes/) | [GitHub](https://github.com/RS485/LogisticsPipes) | [MMPL](https://github.com/RS485/LogisticsPipes/blob/MC-1.5/README.md)  | BuildCraft addon
 [LuaForge](http://www.computercraft.info/forums2/index.php?/topic/5488-147-luaforge-complete-rewrite/) | [GitHub](https://github.com/tiin57/LuaForge) | unknown
 [Metallurgy3](http://www.minecraftforum.net/topic/744918-) | [GitHub](https://github.com/RebelKeithy/Metallurgy3) | unknown | 
 [MapWriter](http://www.minecraftforum.net/topic/1570989-) | [GitHub](https://github.com/daveyliam/mapwriter) | unknown 
@@ -128,7 +128,7 @@ Mod Thread | Source Repository | License | Notes
 [Pixelmon](http://www.minecraftforum.net/topic/1276311-) | [GitHub](https://github.com/MrMasochism/Pixelmon) | unknown
 [Seacraft](https://github.com/AbrarSyed/SeaCraft) | [GitHub](https://github.com/AbrarSyed/SeaCraft) | unknown
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
-[SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown 
+[SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown | IC2 addon
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [License](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
