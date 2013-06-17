@@ -58,6 +58,7 @@ Mod Thread | Source Repository | License | Notes
 [Telicraft](http://www.minecraftforum.net/topic/1617944-) | [GitHub](https://github.com/telinc1/Telicraft) |  [LGPLv3](https://github.com/telinc1/Telicraft/blob/master/COPYING.LESSER)
 [TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickThreading/blob/master/LICENSE)
 [TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
+[TrussMod](https://github.com/RainWarrior/TrussMod) | [GitHub](https://github.com/RainWarrior/TrussMod) |  [GPLv3+ with additional terms](https://github.com/RainWarrior/TrussMod/blob/master/LICENSE) | Mod + coremod
 [TubeStuff](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
