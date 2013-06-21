@@ -135,6 +135,7 @@ Mod Thread | Source Repository | License | Notes
 [PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
 [Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
 [Pixelmon](http://www.minecraftforum.net/topic/1276311-) | [GitHub](https://github.com/MrMasochism/Pixelmon) | unknown
+[RotaryCraft] (http://www.minecraftforum.net/topic/1685078-) | [GitHub] (https://github.com/ReikaKalseki/RotaryCraft) | [License] (https://github.com/ReikaKalseki/RotaryCraft/blob/master/License.txt)
 [Seacraft](https://github.com/AbrarSyed/SeaCraft) | [GitHub](https://github.com/AbrarSyed/SeaCraft) | unknown
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
 [SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown | IC2 addon
