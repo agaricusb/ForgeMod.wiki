@@ -63,6 +63,7 @@ Mod Thread | Source Repository | License | Notes
 [Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
 [Wires and Circuits](http://www.minecraftforum.net/topic/1770603-) | [GitHub](https://github.com/dmillerw/WiresAndCircuits) | [LGPLv3](https://github.com/dmillerw/WiresAndCircuits-OLD/blob/new-code/COPYING.LESSER) | 
+[XReliquary](http://www.minecraftforum.net/topic/1596973-) | [GitHub](https://github.com/x3n0ph0b3/Reliquary) | [GPLv3](https://github.com/x3n0ph0b3/Reliquary/blob/master/COPYING) | 
 
 ### Proprietary with source available / unknown
 Mod Thread | Source Repository | License | Notes
