@@ -14,6 +14,7 @@ Also on this wiki: [[List of Open Source Forge Mods]]
 * No decompilation, avoiding the time, decompile errors, patch fixes required, and need for a decompiler (such as fernflower)
 * Existing mods can be adapted to this process in most cases, new mods should have no trouble ether
 * Supports coremods and custom access transformers (see examples)
+* Works great with various [free build services](http://forums.spout.org/threads/free-build-servers-and-ci-cd-services.7008/) (for example [buildhive](https://buildhive.cloudbees.com/))
 * Open sourced under a permissive license ([SpecialSource](https://github.com/md-5/SpecialSource) is BSD-licensed and [SpecialSourceMP](https://github.com/agaricusb/SpecialSourceMP) is Apache-licensed)
 
 ## Limitations
