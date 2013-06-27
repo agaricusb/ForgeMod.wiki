@@ -24,6 +24,7 @@ Mod Thread | Source Repository | License | Notes
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [Galacticraft](http://www.minecraftforum.net/topic/1687830-) | [GitHub](https://github.com/micdoodle8/Galacticraft) | [LGPLv3](https://github.com/micdoodle8/Galacticraft/blob/master/COPYING) | Coremod, new dimensions
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
+[HexxitGear](https://github.com/sct/HexxitGear) | [GitHub](https://github.com/sct/HexxitGear) | [GPLv3](https://github.com/sct/HexxitGear/blob/master/LICENSE) 
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
