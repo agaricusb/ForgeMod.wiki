@@ -111,6 +111,7 @@ Mod Thread | Source Repository | License | Notes
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
 [IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) | unknown / resources: [CC BY-NC-SA 3.0] (https://github.com/bspkrs/IngameInfo/blob/master/resources/LICENSE) | BaseMod
 [ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
+[Jaffas and more!](http://www.minecraftforum.net/topic/1503486-) | [GitHub](https://github.com/mnn/jaffas) | unknown
 [LavaBukkit](https://github.com/immibis/LavaBukkit) | [GitHub](https://github.com/immibis/LavaBukkit) | unknown
 [LittleBlocks](http://slimevoid.net/littleblocks/) | [GitHub](https://github.com/SlimeVoid/LittleBlocks-FML) | unknown
 [LiquidUU](http://forum.industrial-craft.net/index.php?page=Thread&threadID=8269) | [GitHub](https://github.com/narc0tiq/LiquidUU) | [MMPL 1.0.1](https://github.com/narc0tiq/LiquidUU/blob/master/LICENSE.md) | IC2 addon
