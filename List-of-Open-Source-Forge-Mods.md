@@ -98,6 +98,7 @@ Mod Thread | Source Repository | License | Notes
 [DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
 [Electric Expansion](http://www.minecraftforum.net/topic/1626915-) | [GitHub](https://github.com/Alex-hawks/Electric-Expansion) | [It's My Stuff License](https://github.com/Alex-hawks/Electric-Expansion/blob/master/Mod%20License.txt) 
+[Elemental Creepers](http://www.minecraftforum.net/topic/498342-) | [GitHub](https://github.com/xSmallDeadGuyx/ElementalCreepers) | [License](http://www.minecraftforum.net/topic/498342-151-elemental-creepers-v321-daawwwwwww/)
 [Elemental Tinkerer](http://www.minecraftforum.net/topic/1645904-) | [GitHub](https://github.com/Vazkii/ElementalTinkerer) | [CC BY-NC-SA 3.0](https://github.com/Vazkii/ElementalTinkerer/blob/master/README.md)
 [ExtrabiomesXL 3](http://www.minecraftforum.net/topic/1090288-) | [GitHub](https://github.com/ExtrabiomesXL/ExtrabiomesXL) | [CC BY-SA 3.0](https://github.com/ExtrabiomesXL/ExtrabiomesXL/blob/master/README.md)
 [ForgeMultipart](https://github.com/Chicken-Bones/ForgeMultipart) | [GitHub](https://github.com/Chicken-Bones/ForgeMultipart) | unknown
