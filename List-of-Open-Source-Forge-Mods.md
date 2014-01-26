@@ -67,7 +67,8 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Watson](https://github.com/totemo/watson) | [GitHub](https://github.com/totemo/watson) | [MIT](https://github.com/totemo/watson/blob/master/License.txt)
 [Wires and Circuits](http://www.minecraftforum.net/topic/1770603-) | [GitHub](https://github.com/dmillerw/WiresAndCircuits) | [LGPLv3](https://github.com/dmillerw/WiresAndCircuits-OLD/blob/new-code/COPYING.LESSER) | 
 [XReliquary](http://www.minecraftforum.net/topic/1596973-) | [GitHub](https://github.com/x3n0ph0b3/Reliquary) | [GPLv3](https://github.com/x3n0ph0b3/Reliquary/blob/master/COPYING) | 
-[YALSM (Yet Another Leather Smelting Mod)](http://www.minecraftforum.net/topic/1990063-) | [GitHub](https://github.com/airbreather/YALSM)|[BSD](https://github.com/airbreather/YALSM/blob/master/resources/LICENSE)
+[YAFM (Yet Another Food Mod)](http://www.minecraftforum.net/topic/2086767-) | [GitHub](https://github.com/airbreather/YAFM)|[BSD](https://github.com/airbreather/YAFM/blob/master/src/main/resources/LICENSE) |
+[YALSM (Yet Another Leather Smelting Mod)](http://www.minecraftforum.net/topic/1990063-) | [GitHub](https://github.com/airbreather/YALSM)|[BSD](https://github.com/airbreather/YALSM/blob/master/src/main/resources/LICENSE)
 
 ### Proprietary with source available / unknown
 Mod Thread | Source Repository | License | Notes
