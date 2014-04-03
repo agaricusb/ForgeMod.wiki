@@ -131,6 +131,7 @@ Mod Thread | Source Repository | License | Notes
 [MineFactoryReloaded](http://www.minecraftforum.net/topic/1629898) | [GitHub](https://github.com/powercrystals/MineFactoryReloaded) |  unknown
 [MineForever](http://www.minecraftforum.net/topic/1675882-) | [Bitbucket](https://bitbucket.org/briman0094/mineforever) | [LGPLv3+ with restriction](https://bitbucket.org/briman0094/mineforever/src/da1390eb492632b37c8f242931d71b0466f8abca/License%20Template.txt?at=master)
 [MineFluence](http://www.minecraftforum.net/topic/1660549-) | [GitHub](https://github.com/IonianCupcake/MineFluence) |  unknown
+[Minestuck](http://minestuckmod.tumblr.com) | [GitHub](https://github.com/mraof/Minestuck)
 [MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown | BaseMod
 [Modular Force Field System v3](http://universalelectricity.com/mffs/) | [GitHub](https://github.com/calclavia/Modular-Force-Field-System) | [Calclavia Restricted Public License](https://github.com/calclavia/Modular-Force-Field-System/blob/master/README.md) | 
 [Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
