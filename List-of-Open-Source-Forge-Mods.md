@@ -15,6 +15,7 @@ Mod Thread | Source Repository | License | Notes
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
 [Dimensional Anchors](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
+[ElectricalAge](http://dolu1990.github.io/ElectricalAge/) (ELN) | [GitHub](https://github.com/Dolu1990/ElectricalAge) | [LGPLv3](https://github.com/Dolu1990/ElectricalAge/blob/1.7.2/licence.txt)
 Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Enhanced Books](http://www.minecraftforum.net/topic/1565833-) | [GitHub](https://github.com/aerobit/enhancedbooks) | [WTFPL v2](https://github.com/aerobit/EnhancedBooks/blob/master/LICENSE)
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING.LESSER)
