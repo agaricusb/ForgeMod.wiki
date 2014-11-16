@@ -21,6 +21,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING.LESSER)
 [Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [LGPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER)
 [ExtraneousCraft](http://www.minecraftforum.net/topic/1720161-) | [GitHub](https://github.com/Astorian/ExtraneousCraft) | [LGPLv3](https://github.com/Astorian/ExtraneousCraft/blob/master/COPYING.LESSER) 
+[Forestry](http://forestry.sengir.net/wiki.new/doku.php) | [GitHub](https://github.com/ForestryMC/ForestryMC) | [LGPLv3](https://github.com/ForestryMC/ForestryMC/blob/dev/LICENSE.txt)
 [ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [MIT](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
 [Galacticraft](http://www.minecraftforum.net/topic/1687830-) | [GitHub](https://github.com/micdoodle8/Galacticraft) | [LGPLv3](https://github.com/micdoodle8/Galacticraft/blob/master/COPYING) | Coremod, new dimensions
