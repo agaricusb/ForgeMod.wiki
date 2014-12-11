@@ -96,7 +96,7 @@ Mod Thread | Source Repository | License | Notes
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL 1.0.1](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [Carpenter's Slope](http://www.minecraftforum.net/topic/1790919-) | [Dropbox](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) | unknown
 [ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  | unknown
-[Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/ArnoSaxena/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
+[Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/clienthax/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
 [Compact Mobs](http://www.minecraftforum.net/topic/1545159-) | [GitHub](https://github.com/itsZN/CompactMobs) |  unknown | BuildCraft addon
