@@ -15,6 +15,7 @@ Mod Thread | Source Repository | License | Notes
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
 [Dimensional Anchors](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
+[EconoCraft](https://mods.io/mods/1132-econocraft) | [GitHub](https://github.com/OG-Kloud/Traders) | [Open Source Dedication] | An alternative to Trader. Uses coins as Villager Currency.
 [ElectricalAge](http://dolu1990.github.io/ElectricalAge/) (ELN) | [GitHub](https://github.com/Dolu1990/ElectricalAge) | [LGPLv3](https://github.com/Dolu1990/ElectricalAge/blob/1.7.2/licence.txt)
 Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
 [Enhanced Books](http://www.minecraftforum.net/topic/1565833-) | [GitHub](https://github.com/aerobit/enhancedbooks) | [WTFPL v2](https://github.com/aerobit/EnhancedBooks/blob/master/LICENSE)
@@ -27,7 +28,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Galacticraft](http://www.minecraftforum.net/topic/1687830-) | [GitHub](https://github.com/micdoodle8/Galacticraft) | [LGPLv3](https://github.com/micdoodle8/Galacticraft/blob/master/COPYING) | Coremod, new dimensions
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
 [HexxitGear](https://github.com/sct/HexxitGear) | [GitHub](https://github.com/sct/HexxitGear) | [GPLv3](https://github.com/sct/HexxitGear/blob/master/LICENSE) 
-[HexxitGear Revisted](https://mods.io/mods/1128-hexxit-gear-revisited) | [GitHub](https://github.com/OG-Kloud/Hexxit-Gear) | [GPLv3](https://github.com/OG-Kloud/Hexxit-Gear/blob/1.7.10/LICENSE)
+[HexxitGear Revisted](https://mods.io/mods/1128-hexxit-gear-revisited) | [GitHub](https://github.com/OG-Kloud/Hexxit-Gear) | [GPLv3](https://github.com/OG-Kloud/Hexxit-Gear/blob/1.7.10/LICENSE) | now updated to 1.6.4 & 1.7.10
 [HighlightTips](https://github.com/agaricusb/HighlightTips) | [GitHub](https://github.com/agaricusb/HighlightTips) | [BSD](https://github.com/agaricusb/HighlightTips/blob/master/LICENSE) | 
 [Inventory Tweaks](http://www.minecraftforum.net/topic/1720872-) | [GitHub](https://github.com/Kobata/inventory-tweaks) | [MIT](https://github.com/Kobata/inventory-tweaks/blob/develop/LICENSE.md)
 [Iron Chests](http://www.minecraftforum.net/topic/981855-) | [GitHub](https://github.com/cpw/ironchest) | [GPLv3](https://github.com/cpw/ironchest/blob/master/IronChests2/common/cpw/mods/ironchest/IronChest.java) 
@@ -157,6 +158,7 @@ Mod Thread | Source Repository | License | Notes
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [CC BY-NC-SA 3.0 ](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
+[Trader](https://mods.io/mods/1127-trader) | [GitHub](https://github.com/OG-Kloud/Trader) | [Open Source Dedication] | An Add-on to Artifice to change all villager trades to use Coins
 [TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
 [Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
 [Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
