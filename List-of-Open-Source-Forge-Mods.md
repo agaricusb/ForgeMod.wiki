@@ -67,6 +67,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [TickThreading](http://forum.feed-the-beast.com/threads/tickthreading-concurrent-entity-tile-entity-ticks-and-other-optimisations.6498/) | [GitHub](https://github.com/nallar/TickThreading) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickThreading/blob/master/LICENSE)
 [TickProfiler](https://github.com/nallar/TickProfiler/) | [GitHub](https://github.com/nallar/TickProfiler) | [N Open License V1 (LGPLv3/FreeBSD)](https://github.com/nallar/TickProfiler/blob/master/LICENSE) |   
 [Tinkers' Construct](http://www.minecraftforum.net/topic/1659892-) | [GitHub](https://github.com/mDiyo/TinkersConstruct) | [CC0 (code)/CC BY 3.0 (textures and binaries)](https://github.com/mDiyo/TinkersConstruct/blob/master/README.md)
+[Trader](https://mods.io/mods/1127-trader) | [GitHub](https://github.com/OG-Kloud/Trader) | [Open Source Dedication] | An Add-on to Artifice to change all villager trades to use Coins
 [TrussMod](https://github.com/RainWarrior/TrussMod) | [GitHub](https://github.com/RainWarrior/TrussMod) |  [GPLv3+ with additional terms](https://github.com/RainWarrior/TrussMod/blob/master/LICENSE) | Mod + coremod
 [TubeStuff](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [Universal Electricity](http://www.minecraftforum.net/topic/1276496-) | [GitHub](https://github.com/calclavia/Universal-Electricity) |  [LGPLv3](https://github.com/calclavia/Universal-Electricity/blob/master/README.md)
@@ -158,7 +159,6 @@ Mod Thread | Source Repository | License | Notes
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [CC BY-NC-SA 3.0 ](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
 [ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
-[Trader](https://mods.io/mods/1127-trader) | [GitHub](https://github.com/OG-Kloud/Trader) | [Open Source Dedication] | An Add-on to Artifice to change all villager trades to use Coins
 [TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
 [Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
 [Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
