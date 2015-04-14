@@ -5,6 +5,7 @@ Mod Thread | Source Repository | License | Notes
 --- | --- | --- | --- 
 [Advanced Repulsion Systems](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | [IC2 Forum](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | [LGPLv3](http://forum.industrial-craft.net/index.php?page=Thread&postID=65261) | source in jar
 [Advanced Machines](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [IC2 Forum](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [MIT](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | source in jar; IC2 addon
+[Applied Energistics 2](http://ae-mod.info/) | [GitHub](https://github.com/AppliedEnergistics/Applied-Energistics-2) | [GPLv3](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/rv2/LICENSE) |  
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/CampingMod-mcmod) |  [GPLv3](https://github.com/Rikmuld/CampingMod-mcmod/blob/master/COPYING)
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java) | IC2 addon
