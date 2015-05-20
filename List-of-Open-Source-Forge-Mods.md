@@ -48,6 +48,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [ModAnalyzer](https://github.com/agaricusb/ModAnalyzer) | [GitHub](https://github.com/agaricusb/ModAnalyzer) | [BSD](https://github.com/agaricusb/ModAnalyzer/blob/master/LICENSE) 
 [ModPLC](http://www.minecraftforum.net/topic/1594223-) | [GitHub](https://github.com/magnifikus/modPLC) | [LGPLv3](https://github.com/magnifikus/modPLC/blob/master/COPYING.LESSER) 
 [Modular Force Field System v2 Classic](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9187) | [Bitbucket](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | [GPLv3+](https://bitbucket.org/SeargeDP/modularforcefieldsystem) | IC2 addon
+[Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | [BSD](http://machinemuse.net/license.txt) | partially written in Scala
 [Modular Powersuits Addons](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [GitHub](https://github.com/Andrew2448/Andrew2448PowersuitAddons) | [BSD](https://github.com/Andrew2448/Andrew2448PowersuitAddons/blob/master/MODLICENSE.txt) 
 [MT100 Terminal Emulator](https://github.com/RainWarrior/MT100) | [GitHub](https://github.com/RainWarrior/MT100) | [GPLv3+ with MC and Forge linking exception](https://github.com/RainWarrior/MT100/blob/master/LICENSE)
 [MumbleLink](http://www.minecraftforum.net/topic/217587-) | [GitHub](https://github.com/zsawyer/MumbleLink), [SF](https://sourceforge.net/projects/modmumblelink/) | [LGPLv3](https://github.com/zsawyer/MumbleLink/blob/master/LICENSE.txt) | [jars](https://sourceforge.net/projects/modmumblelink/files/?source=navbar), has public API for extensions
@@ -142,7 +143,6 @@ Mod Thread | Source Repository | License | Notes
 [Minestuck](http://minestuckmod.tumblr.com) | [GitHub](https://github.com/mraof/Minestuck)
 [MobTalker](http://www.minecraftforum.net/topic/1300071-) | [GitHub](https://github.com/fls81245/Minecraft_MobTalker) | unknown | BaseMod
 [Modular Force Field System v3](http://universalelectricity.com/mffs/) | [GitHub](https://github.com/calclavia/Modular-Force-Field-System) | [Calclavia Restricted Public License](https://github.com/calclavia/Modular-Force-Field-System/blob/master/README.md) | 
-[Modular Powersuits](http://www.minecraftforum.net/topic/1636785-) | [GitHub](https://github.com/MachineMuse/MachineMusePowersuits) | unknown | partially written in Scala
 [Natura](http://www.minecraftforum.net/topic/1753754-) | [GitHub](https://github.com/mDiyo/Natura) | unknown
 [NEIAddons](http://www.minecraftforum.net/topic/1803460-) | [GitHub](https://github.com/bdew/neiaddons) | [MMPL](https://github.com/bdew/neiaddons/blob/master/MMPL-1.0.txt) | 
 [NetherOres](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/NetherOres) |  unknown
