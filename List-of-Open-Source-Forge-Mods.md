@@ -8,6 +8,7 @@ Mod Thread | Source Repository | License | Notes
 [Applied Energistics 2](http://ae-mod.info/) | [GitHub](https://github.com/AppliedEnergistics/Applied-Energistics-2) | [GPLv3](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/rv2/LICENSE) |  
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/CampingMod-mcmod) |  [GPLv3](https://github.com/Rikmuld/CampingMod-mcmod/blob/master/COPYING)
+[ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) | [GitHub](https://github.com/Chicken-Bones?tab=repositories) | [MIT](https://github.com/Chicken-Bones/CodeChickenCore/blob/master/LICENSE.txt)
 [Compact Solars](http://forum.industrial-craft.net/?page=Thread&threadID=4827) | [GitHub](https://github.com/cpw/compactsolars) | [GPLv3](https://github.com/cpw/compactsolars/blob/master/CompactSolarArrays/src/cpw/mods/compactsolars/client/ClientProxy.java) | IC2 addon
 [Compact Windmills](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9205) | [GitHub](https://github.com/Aroma1997/CompactWindmills) | [GPL v3 with exceptions](https://github.com/Aroma1997/CompactWindmills/blob/master/license.txt) | IC2 addon
 [Complex Machines](http://www.minecraftforum.net/topic/1774985-) | [GitHub](https://github.com/pixlepix/complexmachines) | [MIT](http://www.minecraftforum.net/topic/1774985-151forgeuecomplex-machines/) with parts under [LGPLv3](https://github.com/pixlepix/complexmachines/blob/master/src/minecraft/pixlepix/complexmachines/client/render/item/RenderItemExtractor.java)| 
@@ -101,7 +102,6 @@ Mod Thread | Source Repository | License | Notes
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL 1.0.1](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [Carpenter's Slope](http://www.minecraftforum.net/topic/1790919-) | [Dropbox](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) | unknown
-[ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) |  | unknown
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/clienthax/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
