@@ -93,6 +93,7 @@ Mod Thread | Source Repository | License | Notes
 [AtomicStryker's Mods (Minions, Multi Mine, Pet Bat...)](http://www.atomicstryker.net/) | [Google Code](http://code.google.com/p/atomicstrykers-minecraft-mods/source/browse/) | [License] (http://www.atomicstryker.net/about.php) |  
 [Atum: Journey Into The Sands](http://www.minecraftforum.net/topic/1756783-) | [GitHub](https://github.com/rebelkeithy/atum) | unknown |  
 [Barrels](http://www.minecraftforum.net/topic/1694276-) | [Minecraft Forums](http://www.minecraftforum.net/topic/1694276-) | unknown |
+[Better Sprinting](http://minecraft.curseforge.com/mc-mods/227409-better-sprinting) | [GitHub](https://github.com/chylex/Better-Sprinting) | [License](https://github.com/chylex/Better-Sprinting/blob/master/README.md#project-license) |
 [BetterStorage](http://www.minecraftforum.net/topic/1548203-) | [GitHub](https://github.com/copyboy/mod_BetterStorage) | unknown |  
 [Biomes O' Plenty](http://www.minecraftforum.net/topic/1495041-) | [GitHub](https://github.com/ted80/BiomesOPlenty) | unknown | 
 [BOP Integration](http://www.minecraftforum.net/topic/1727516-) | [GitHub](https://github.com/futureamnet/BOP-Integration) | unknown | 
@@ -123,6 +124,7 @@ Mod Thread | Source Repository | License | Notes
 [GotoLink's Updates](http://www.minecraftforum.net/topic/1651891-) | [GitHub](https://github.com/GotoLink?tab=repositories) | unknown
 [Greg's Lighting](http://www.minecraftforum.net/topic/1357011-) | [GitHub](https://github.com/CannibalVox/GregsLighting) | unknown | 
 [GuiAPI](http://www.minecraftforum.net/topic/612536-) | [GitHub](https://github.com/ShaRose/GuiAPI) | unknown |  Coremod
+[Hardcore Ender Expansion](http://hee.chylex.com/) | [GitHub](https://github.com/chylex/Hardcore-Ender-Expansion/) | [License](https://github.com/chylex/Hardcore-Ender-Expansion/blob/master/README.md#source-code-and-asset-license) |
 [Inficraft](http://www.minecraftforum.net/topic/521617-147-) | [GitHub](https://github.com/mDiyo/Inficraft) |  unknown
 [IngameInfo](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/IngameInfo) | unknown / resources: [CC BY-NC-SA 3.0] (https://github.com/bspkrs/IngameInfo/blob/master/resources/LICENSE) | BaseMod
 [ItemSearch](http://www.minecraftforum.net/topic/1684970-) | [Bitbucket](https://bitbucket.org/briman0094/itemsearch) | unknown
