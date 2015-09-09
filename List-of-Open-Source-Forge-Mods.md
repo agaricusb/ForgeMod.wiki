@@ -17,6 +17,7 @@ Mod Thread | Source Repository | License | Notes
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
 [Dimensional Anchors](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
+[DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | [Apache 2.0](https://github.com/Ivorforce/IvToolkit/blob/master/LICENSE) |  
 [EconoCraft](https://mods.io/mods/1132-econocraft) | [GitHub](https://github.com/OG-Kloud/Traders) | [Open Source Dedication] | An alternative to Trader. Uses coins as Villager Currency.
 [ElectricalAge](http://dolu1990.github.io/ElectricalAge/) (ELN) | [GitHub](https://github.com/Dolu1990/ElectricalAge) | [LGPLv3](https://github.com/Dolu1990/ElectricalAge/blob/1.7.2/licence.txt)
 Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalSciences) | [LGPLv3](https://github.com/jezzadabomb338/ElementalSciences/blob/master/COPYING.LESSER) | 
@@ -110,7 +111,6 @@ Mod Thread | Source Repository | License | Notes
 [CraftGuide](http://www.minecraftforum.net/topic/731133-) | [GitHub](https://github.com/Uristqwerty/CraftGuide) | [License](https://github.com/Uristqwerty/CraftGuide/blob/master/license.txt)
 [Dimensional Doors](http://www.minecraftforum.net/topic/1650007-) | [GitHub](https://github.com/StevenRS11/DimDoors) | unknown
 [DirectionHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/DirectionHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/DirectionHUD/blob/master/resources/LICENSE) | BaseMod
-[DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | unknown |  
 [Easy Crafting](http://www.minecraftforum.net/topic/1558714-) | [GitHub](https://github.com/LepkoQQ/EasyCrafting) | [License](https://github.com/LepkoQQ/EasyCrafting/blob/master/README.md)  
 [Electric Expansion](http://www.minecraftforum.net/topic/1626915-) | [GitHub](https://github.com/Alex-hawks/Electric-Expansion) | [It's My Stuff License](https://github.com/Alex-hawks/Electric-Expansion/blob/master/Mod%20License.txt) 
 [Elemental Creepers](http://www.minecraftforum.net/topic/498342-) | [GitHub](https://github.com/xSmallDeadGuyx/ElementalCreepers) | [License](http://www.minecraftforum.net/topic/498342-)
