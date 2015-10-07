@@ -170,3 +170,4 @@ Mod Thread | Source Repository | License | Notes
 [Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
 [Xhamolk's Advanced Crafting Table (XACT)](http://www.minecraftforum.net/topic/1551715-) | [GitHub](https://github.com/Xhamolk/XACT) | unknown
 [ZornCo Mods](https://github.com/ZornTaov/zornco) | [GitHub](https://github.com/ZornTaov/zornco) | unknown  
+[Trinia Mod](http://www.planetminecraft.com/mod/125-trinia/) | [GitHub](https://github.com/papertazer/TriniaMod) | unknown
