@@ -83,7 +83,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [XReliquary](http://www.minecraftforum.net/topic/1596973-) | [GitHub](https://github.com/x3n0ph0b3/Reliquary) | [GPLv3](https://github.com/x3n0ph0b3/Reliquary/blob/master/COPYING) | 
 [YAFM (Yet Another Food Mod)](http://www.minecraftforum.net/topic/2086767-) | [GitHub](https://github.com/airbreather/YAFM)|[BSD](https://github.com/airbreather/YAFM/blob/master/src/main/resources/LICENSE) |
 [YALSM (Yet Another Leather Smelting Mod)](http://www.minecraftforum.net/topic/1990063-) | [GitHub](https://github.com/airbreather/YALSM)|[BSD](https://github.com/airbreather/YALSM/blob/master/src/main/resources/LICENSE)
-[Trinia Mod](http://www.planetminecraft.com/mod/125-trinia/) | [GitHub](https://github.com/papertazer/TriniaMod-1.8) | [BSD]
+[Trinia Mod](http://www.planetminecraft.com/mod/125-trinia/) | [GitHub](https://github.com/papertazer/TriniaMod-1.8) | [BSD] (https://github.com/papertazer/TriniaMod-1.8/blob/master/LICENSE)
 
 ### Proprietary with source available / unknown
 Mod Thread | Source Repository | License | Notes
