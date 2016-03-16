@@ -25,6 +25,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Enhanced Books](http://www.minecraftforum.net/topic/1565833-) | [GitHub](https://github.com/aerobit/enhancedbooks) | [WTFPL v2](https://github.com/aerobit/EnhancedBooks/blob/master/LICENSE)
 [Enhanced Portals](http://www.minecraftforum.net/topic/1301217-) | [GitHub](https://github.com/ShadedDimension/enhanced-portals) | [LGPLv3](https://github.com/ShadedDimension/enhanced-portals/blob/master/COPYING.LESSER)
 [Equivalent Exchange 3](http://www.minecraftforum.net/topic/1540010-) | [GitHub](https://github.com/pahimar/Equivalent-Exchange-3) | [LGPLv3](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER)
+[Extra Golems](http://minecraft.curseforge.com/projects/extra-golems) | [GitHub](https://github.com/sky0-1/Extra-Golems-1.8.9) | [Custom License](http://pastebin.com/XzRHusmU)
 [ExtraneousCraft](http://www.minecraftforum.net/topic/1720161-) | [GitHub](https://github.com/Astorian/ExtraneousCraft) | [LGPLv3](https://github.com/Astorian/ExtraneousCraft/blob/master/COPYING.LESSER) 
 [Forestry](http://forestry.sengir.net/wiki.new/doku.php) | [GitHub](https://github.com/ForestryMC/ForestryMC) | [LGPLv3](https://github.com/ForestryMC/ForestryMC/blob/dev/LICENSE.txt)
 [ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [MIT](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
