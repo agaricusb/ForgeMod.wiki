@@ -30,6 +30,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Forestry](http://forestry.sengir.net/wiki.new/doku.php) | [GitHub](https://github.com/ForestryMC/ForestryMC) | [LGPLv3](https://github.com/ForestryMC/ForestryMC/blob/dev/LICENSE.txt)
 [ForgeBackup](http://www.minecraftforge.net/forum/index.php?topic=4606.0) | [GitHub](https://github.com/monoxide0184/ForgeBackup) | [MIT](https://github.com/monoxide0184/ForgeBackup/blob/master/LICENSE.md)
 [Forge Essentials](http://www.minecraftforum.net/topic/1592223-) | [GitHub](https://github.com/ForgeEssentials/ForgeEssentialsMain) | [GPLv3](https://github.com/ForgeEssentials/ForgeEssentialsMain/blob/master/LICENSE.TXT)
+[Flaxbeard's Steam Power](http://forum.feed-the-beast.com/threads/52961/) | [GitHub](https://github.com/Esteemed-Innovation/Flaxbeards-Steam-Power) | [GPLv3](https://github.com/Esteemed-Innovation/Flaxbeards-Steam-Power/blob/master/LICENSE)
 [Galacticraft](http://www.minecraftforum.net/topic/1687830-) | [GitHub](https://github.com/micdoodle8/Galacticraft) | [LGPLv3](https://github.com/micdoodle8/Galacticraft/blob/master/COPYING) | Coremod, new dimensions
 [GraveStone mod](http://www.minecraftforum.net/topic/1711328-) | [GitHub](https://github.com/NightKosh/GraveStone-mod) | [LGPLv3](https://github.com/NightKosh/GraveStone-mod/blob/master/COPYING.LESSER)
 [HexxitGear](https://github.com/sct/HexxitGear) | [GitHub](https://github.com/sct/HexxitGear) | [GPLv3](https://github.com/sct/HexxitGear/blob/master/LICENSE) 
@@ -110,6 +111,7 @@ Mod Thread | Source Repository | License | Notes
 [Boxes](http://www.minecraftforum.net/topic/1705322-) | [GitHub](https://github.com/Matchlighter/Boxes)  | [License](https://github.com/Matchlighter/Boxes/blob/master/README.md)
 [BuildCraft](http://www.mod-buildcraft.com/) | [GitHub](https://github.com/BuildCraft/BuildCraft) | [MMPL 1.0.1](http://www.mod-buildcraft.com/MMPL-1.0.txt) |  
 [Carpenter's Slope](http://www.minecraftforum.net/topic/1790919-) | [Dropbox](https://www.dropbox.com/sh/anle08zv6u99jwj/tIZcxizuqi/sourcecode) | unknown
+[ChaoticKarma](http://forum.feed-the-beast.com/threads/144268/) | [GitHub](https://github.com/elifoster/chaotickarma) | unknown
 [Chococraft](http://www.minecraftforum.net/topic/1119809-) | [GitHub](https://github.com/clienthax/chococraft) | [License] (https://github.com/ArnoSaxena/chococraft/blob/master/MinecraftForumOP.txt#L897) | 
 [CoFHLib](http://www.minecraftforum.net/topic/1773528-) | [GitHub](https://github.com/KingLemming/CoFHLib) | [CoFH Common Library License](https://github.com/KingLemming/CoFHLib/blob/master/LICENSE.txt) | | 
 [Coral Reef Mod](http://www.minecraftforum.net/topic/1106449-) | [GitHub](https://github.com/q3hardcore/CoralMod) | unknown
@@ -158,12 +160,14 @@ Mod Thread | Source Repository | License | Notes
 [OpenPeripheral](http://www.computercraft.info/forums2/index.php?/topic/13063-mc-152-cc-153-openperipheral/) | [GitHub](https://github.com/mikeemoo/OpenPeripheral) | unknown | ComputerCraft addon
 [PatchEngine](https://github.com/MazeXD/PatchEngine) | [GitHub](https://github.com/MazeXD/PatchEngine) | unknown | Coremod
 [Painter's Flower Pot](http://www.minecraftforum.net/topic/1611327-) | [Dropbox](https://www.dropbox.com/sh/788l7bf2ba7xxyu/cpiqbdUzgi/sourcecode) | unknown
+[Ping!](http://forum.feed-the-beast.com/threads/130243/) | [GitHub](https://github.com/elifoster/ping) | unknown
 [PlasmaCraft](http://www.minecraftforum.net/topic/1305647-) | [GitHub](https://github.com/Malkierian/PlasmaCraft) |  unknown
 [Power Converters](http://www.minecraftforum.net/topic/1629898-) | [GitHub](https://github.com/powercrystals/PowerConverters) | unknown
 [Pixelmon](http://www.minecraftforum.net/topic/1276311-) | [GitHub](https://github.com/MrMasochism/Pixelmon) | unknown
 [RotaryCraft] (http://www.minecraftforum.net/topic/1685078-) | [GitHub] (https://github.com/ReikaKalseki/RotaryCraft) | [License] (https://github.com/ReikaKalseki/RotaryCraft/blob/master/License.txt)
 [Seacraft](https://github.com/AbrarSyed/SeaCraft) | [GitHub](https://github.com/AbrarSyed/SeaCraft) | unknown
 [SecretRoomsMod](http://www.minecraftforum.net/topic/546192-) | [GitHub](https://github.com/AbrarSyed/SecretRoomsMod-forge) | unknown
+[SeedCopy](http://forum.feed-the-beast.com/threads/1-7-10-seedcopy-latest-1-1-0.106912/) | [GitHub](https://github.com/elifoster/seedcopy) | unknown
 [SeedManager](http://forum.industrial-craft.net/index.php?page=Thread&threadID=5152) | [GitHub](https://github.com/FunnyMan3595/SeedManager) | unknown | IC2 addon
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
