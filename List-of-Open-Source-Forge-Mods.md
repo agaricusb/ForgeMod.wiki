@@ -172,7 +172,6 @@ Mod Thread | Source Repository | License | Notes
 [StargateTech](http://www.minecraftforum.net/topic/1584795-) | [GitHub](https://github.com/LordFokas/StargateTech) | [License](https://github.com/LordFokas/StargateTech/blob/master/LICENSE.txt)
 [StatusEffectHUD](http://www.minecraftforum.net/topic/1114612-) | [GitHub](https://github.com/bspkrs/StatusEffectHUD) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/StatusEffectHUD/blob/master/resources/LICENSE) |  BaseMod
 [Thaumic Tinkerer](http://www.minecraftforum.net/topic/1813058-) | [GitHub](https://github.com/Vazkii/ThaumicTinkerer) | [CC BY-NC-SA 3.0 ](https://github.com/Vazkii/ThaumicTinkerer/blob/master/README.md) | 
-[ThirstMod](http://www.minecraftforum.net/topic/1016543-) | [GitHub](https://github.com/tarun1998/ThirstMod) | unknown
 [TreeCapitator](http://www.minecraftforum.net/topic/1009577-) | [GitHub](https://github.com/bspkrs/TreeCapitator) | unknown / resources: [CC BY-NC-SA 3.0](https://github.com/bspkrs/TreeCapitator/blob/master/resources/LICENSE) |  Coremod
 [Tutorial by TarzanBuzzyMan](https://github.com/TarzanBuzzyMan/tutorial) | [GitHub](https://github.com/TarzanBuzzyMan/tutorial) | unknown |  demonstrates use of TESR and ISBRH
 [Weeping Angels](http://www.minecraftforum.net/topic/694829-) | [GitHub](https://github.com/ynohtna92/weepingAngels) |  unknown
