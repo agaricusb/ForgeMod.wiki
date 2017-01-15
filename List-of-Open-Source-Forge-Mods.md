@@ -18,7 +18,7 @@ Mod Thread | Source Repository | License | Notes
 [Decorative Blocks Mod](http://www.planetminecraft.com/mod/decorative-blocks-mod/) | [GitHub](https://github.com/jtrent238/Decorative-Blocks-Mod) | []()|   Adds many decorative blocks to Minecraft |
 [DeveloperCapesAPI](https://github.com/jadar/DeveloperCapesAPI) | [GitHub](https://github.com/jadar/DeveloperCapesAPI) | [LGPLv3](https://github.com/jadar/DeveloperCapesAPI/blob/master/COPYING.LESSER)
 [Dimensional Anchors](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
-[Doomlike Dungeons](https://github.com/BlackJar72/DoomlikeDungeons) | [GitHub](https://github.com/BlackJar72/DoomlikeDungeons) | [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)
+[Doomlike Dungeons](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293843-doomlike-dungeons) | [GitHub](https://github.com/BlackJar72/DoomlikeDungeons) | [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)
 [DreamLand](http://www.minecraftforum.net/topic/1825763-) | [GitHub](https://github.com/JennyLeeP/JLPModJam) |   [LGPLv3](https://github.com/JennyLeeP/JLPModJam/blob/master/COPYING.LESSER)
 [DynmapForge](http://www.minecraftforum.net/topic/1543523-) | [GitHub](https://github.com/webbukkit/DynmapForge) | [Apache 2.0](https://github.com/Ivorforce/IvToolkit/blob/master/LICENSE) |  
 [EconoCraft](https://mods.io/mods/1132-econocraft) | [GitHub](https://github.com/OG-Kloud/Traders) | [Open Source Dedication] | An alternative to Trader. Uses coins as Villager Currency.
