@@ -7,6 +7,7 @@ Mod Thread | Source Repository | License | Notes
 [Advanced Machines](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [IC2 Forum](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | [MIT](http://forum.industrial-craft.net/index.php?page=Thread&threadID=9335) | source in jar; IC2 addon
 [Ancient Trees](http://minecraft.curseforge.com/mc-mods/229626-ancient-trees) | [GitHub](https://github.com/MinecraftModArchive/Dendrology) | [Unlicense (Public Domain)](https://github.com/MinecraftModArchive/Dendrology/blob/master/UNLICENSE)
 [Applied Energistics 2](http://ae-mod.info/) | [GitHub](https://github.com/AppliedEnergistics/Applied-Energistics-2) | [GPLv3](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/rv2/LICENSE) |  
+[Botania](botaniamod.net/) | [Github](https://github.com/Vazkii/Botania) | [Botania License](http://botaniamod.net/license.php)
 [BukkitForge](http://www.minecraftforge.net/forum/index.php?topic=3254.0‎) | [GitHub](https://github.com/keepcalm/BukkitForge) | [LGPLv3](https://github.com/keepcalm/BukkitForge/blob/master/README.md#LICENSE:) |  
 [Camping Mod](http://www.minecraftforum.net/topic/1566230-) | [GitHub](https://github.com/Rikmuld/CampingMod-mcmod) |  [GPLv3](https://github.com/Rikmuld/CampingMod-mcmod/blob/master/COPYING)
 [ChickenBone's mods (NEI, WR-CBE, Ender Storage...)](http://www.minecraftforum.net/topic/909223-) | [GitHub](https://github.com/Chicken-Bones?tab=repositories) | [MIT](https://github.com/Chicken-Bones/CodeChickenCore/blob/master/LICENSE.txt)
