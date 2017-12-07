@@ -52,6 +52,7 @@ Elemental Sciences | [GitHub](https://github.com/jezzadabomb338/ElementalScience
 [Kore Sample](http://minecraft.curseforge.com/mc-mods/229624-kore-sample) | [GitHub](https://github.com/MinecraftModArchive/KoreSample) | [Unlicense (Public Domain)](https://github.com/MinecraftModArchive/KoreSample/blob/master/UNLICENSE)
 [LiquidXP](http://www.minecraftforum.net/topic/1001131-) | [Minecraft Forum](http://www.minecraftforum.net/topic/1001131-) | [MIT](http://www.minecraftforum.net/topic/1001131-#License) | source in jar
 [MAtmos](http://www.minecraftforum.net/topic/379925-) | [GitHub](https://github.com/Hurricaaane/MAtmos) |  [WTFPLv2](https://github.com/Hurricaaane/MAtmos/blob/master/README.md)
+[MeeCreeps](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2871995-meecreeps-a-mod-inspired-on-the-rick-morty-series) | [GitHub](https://github.com/McJty/MeeCreeps) | [MIT](https://github.com/McJty/MeeCreeps/blob/master/LICENSE)
 [Mekanism](http://www.minecraftforum.net/topic/1361286-) | [GitHub](https://github.com/aidancbrady/Mekanism) | [MIT](https://github.com/aidancbrady/Mekanism/blob/master/README.md)
 [Minecraft Comes Alive](http://www.minecraftforum.net/topic/926757-) | [Minecraft Forums](http://www.minecraftforum.net/topic/926757-) |  [GPLv3](http://opensource.org/licenses/GPL-3.0)
 [MineTech+](https://github.com/aronthor/MineTech) | [GitHub](https://github.com/aronthor/MineTech) |  [LGPLv3](https://github.com/aronthor/MineTech/blob/master/COPYING.LESSER)
